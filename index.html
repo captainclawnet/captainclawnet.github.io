@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0927">
+<title>Claw 2</title>
+<meta name="description" content="Captain Claw is back for the game's 30th birthday. Play the 1997 pirate platformer in your browser, or download it for Windows, macOS, Linux, Android and iOS.">
+<link rel="canonical" href="https://captainclawnet.github.io/">
+<link rel="icon" type="image/png" sizes="512x512" href="/Claw2/icons/claw-512.png">
+<link rel="apple-touch-icon" href="/Claw2/icons/claw-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Claw 2">
+<meta property="og:description" content="Captain Claw is back for the game's 30th birthday. Play in your browser or download it for every platform.">
+<meta property="og:url" content="https://captainclawnet.github.io/">
+<meta property="og:image" content="https://captainclawnet.github.io/Claw2/icons/claw-512.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Captain Claw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claw 2">
+<meta name="twitter:description" content="Captain Claw is back for the game's 30th birthday. Play in your browser or download it for every platform.">
+<meta name="twitter:image" content="https://captainclawnet.github.io/Claw2/icons/claw-512.png">
+<link rel="preload" as="image" href="logo2.webp">
+<link rel="stylesheet" href="site.css">
+<style>
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:clamp(16px,4vw,56px);width:min(1240px,100%);flex:1 0 auto;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.art{align-self:end;justify-self:start;width:min(100%,760px);margin:24px 0 clamp(12px,4vh,40px);pointer-events:none;line-height:0;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.art img{display:block;width:100%;max-height:calc(100vh - 150px);max-height:calc(100svh - 150px);object-fit:contain;object-position:bottom}
+.intro{order:-1;padding:clamp(40px,8vh,96px) 0}
+h1{position:relative;width:min(100%,400px);margin:0;line-height:0}
+h1 img{width:100%;filter:drop-shadow(0 6px 18px #000c)}
+.lead{max-width:30em;margin:28px 0 30px;color:var(--muted);font-size:clamp(17px,1.7vw,19px)}
+.play{min-height:64px;padding:0 36px;font-size:21px;white-space:nowrap}
+.play svg{width:24px;height:24px}
+.also{margin:30px 0 6px;color:#ffffff80;font:12px var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.platform-links{margin-left:-14px}
+@media (min-width:821px) and (max-height:820px){
+  .intro{padding:28px 0}
+  h1{width:min(100%,320px)}
+  .lead{margin:18px 0 22px}
+  .play{min-height:56px}
+  .also{margin-top:20px}
+}
+@media (min-width:821px) and (max-height:620px){
+  .intro{padding:14px 0}
+  h1{width:min(100%,240px)}
+  .lead{margin:10px 0 14px;font-size:16px}
+  .play{min-height:48px;font-size:18px}
+  .also{margin:12px 0 2px}
+}
+@media (min-width:821px) and (max-height:520px){
+  .intro{padding:8px 0}
+  h1{width:min(100%,190px)}
+  .lead{margin:6px 0 10px;font-size:15px;line-height:1.4}
+  .play{min-height:44px;font-size:17px}
+  .also{margin:8px 0 0}
+  footer{padding-top:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+}
+@media (min-width:821px) and (max-width:1100px){.play{padding:0 26px;font-size:19px}}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;min-height:0;text-align:center}
+  .intro{order:-1;padding:64px 0 8px}
+  h1{margin:0 auto;width:min(70%,260px)}
+  .lead{margin-inline:auto}
+  .platform-links{justify-content:center;margin:0}
+  .art{justify-self:center;width:min(92%,440px);margin-bottom:0}
+}
+@media (max-width:480px){.play{width:100%;padding:0 16px;white-space:normal}}
+</style>
+</head>
+<body>
+<div class="lang" role="group" aria-label="Language"></div>
+<main class="hero">
+<div class="art"><img src="claw.webp" width="1500" height="1500" alt="Captain Claw" data-i18n-alt="artAlt"></div>
+<div class="intro">
+<h1><img src="logo2.webp" width="1600" height="797" alt="Claw 2"></h1>
+<p class="lead" data-i18n="lead">Loved by many… feared by all. Brought back from Davy Jones’s locker 30 years after the release, Captain Claw is ready for the new adventure… on modern hardware.</p>
+<a class="btn gold play" href="/Claw2/"><svg class="icon" aria-hidden="true"><use href="icons.svg#play"/></svg><span data-i18n="play">Play in your browser</span></a>
+<p class="also" data-i18n="also">Or download for</p>
+<ul class="platform-links" id="platforms">
+<li><a href="download.html?os=windows&amp;start=1" data-os="windows"><svg class="icon" aria-hidden="true"><use href="icons.svg#windows"/></svg>Windows</a></li>
+<li><a href="download.html?os=macos&amp;start=1" data-os="macos"><svg class="icon" aria-hidden="true"><use href="icons.svg#macos"/></svg>macOS</a></li>
+<li><a href="download.html?os=linux&amp;start=1" data-os="linux"><svg class="icon" aria-hidden="true"><use href="icons.svg#linux"/></svg>Linux</a></li>
+<li><a href="download.html?os=android&amp;start=1" data-os="android"><svg class="icon" aria-hidden="true"><use href="icons.svg#android"/></svg>Android</a></li>
+<li><a href="download.html?os=ios" data-os="ios"><svg class="icon" aria-hidden="true"><use href="icons.svg#ios"/></svg>iOS</a></li>
+</ul>
+</div>
+</main>
+<footer><span data-i18n="disclaimer">Claw 2 is an unofficial fan project. Captain Claw was created by Monolith Productions in 1997.</span><br><a href="https://www.flaticon.com/authors/freepik" rel="noopener" data-i18n="flags">Flag icons by Freepik from flaticon.com</a></footer>
+<script src="site.js"></script>
+<script>
+(function () {
+var site = window.ClawSite;
+site.text.en = {
+  artAlt: 'Captain Claw',
+  lead: 'Loved by many… feared by all. Brought back from Davy Jones’s locker 30 years after the release, Captain Claw is ready for the new adventure… on modern hardware.',
+  play: 'Play in your browser', also: 'Or download for',
+  disclaimer: 'Claw 2 is an unofficial fan project. Captain Claw was created by Monolith Productions in 1997.',
+  flags: 'Flag icons by Freepik from flaticon.com'
+};
+site.text.pl = {
+  artAlt: 'Kapitan Claw',
+  lead: 'Uwielbia go wielu – boją się wszyscy. Wskrzeszony po 30 latach od premiery, by przeżyć nową przygodę… na współczesnym sprzęcie.',
+  play: 'Graj w przeglądarce', also: 'Albo pobierz na',
+  disclaimer: 'Claw 2 to nieoficjalny projekt fanowski. Captain Claw został stworzony przez Monolith Productions w 1997 roku.',
+  flags: 'Ikony flag: Freepik, flaticon.com'
+};
+site.text.de = {
+  artAlt: 'Captain Claw',
+  lead: 'Von vielen geliebt… von allen gefürchtet. 30 Jahre nach dem Erscheinen aus Davy Jones’ Kiste zurückgeholt, ist Captain Claw bereit für ein neues Abenteuer… auf moderner Hardware.',
+  play: 'Im Browser spielen', also: 'Oder herunterladen für',
+  disclaimer: 'Claw 2 ist ein inoffizielles Fanprojekt. Captain Claw wurde 1997 von Monolith Productions entwickelt.',
+  flags: 'Flaggensymbole von Freepik, flaticon.com'
+};
+site.text.es = {
+  artAlt: 'Capitán Claw',
+  lead: 'Amado por muchos… temido por todos. Rescatado del cofre de Davy Jones 30 años después de su lanzamiento, el Capitán Claw está listo para una nueva aventura… en hardware moderno.',
+  play: 'Jugar en el navegador', also: 'O descárgalo para',
+  disclaimer: 'Claw 2 es un proyecto no oficial hecho por fans. Captain Claw fue creado por Monolith Productions en 1997.',
+  flags: 'Iconos de banderas de Freepik, flaticon.com'
+};
+site.text.br = {
+  artAlt: 'Capitão Claw',
+  lead: 'Amado por muitos… temido por todos. Resgatado do baú de Davy Jones 30 anos após o lançamento, o Capitão Claw está pronto para uma nova aventura… em hardware moderno.',
+  play: 'Jogar no navegador', also: 'Ou baixe para',
+  disclaimer: 'Claw 2 é um projeto não oficial feito por fãs. Captain Claw foi criado pela Monolith Productions em 1997.',
+  flags: 'Ícones de bandeiras de Freepik, flaticon.com'
+};
+site.text.ru = {
+  artAlt: 'Капитан Клоу',
+  lead: 'Любим многими… страшен всем. Спустя 30 лет после выхода капитан Клоу вернулся из сундука Дейви Джонса и готов к новому приключению… на современном железе.',
+  play: 'Играть в браузере', also: 'Или скачайте для',
+  disclaimer: 'Claw 2 — неофициальный фанатский проект. Captain Claw создан Monolith Productions в 1997 году.',
+  flags: 'Иконки флагов: Freepik, flaticon.com'
+};
+site.text.jp = {
+  artAlt: 'キャプテン・クロウ',
+  lead: '多くの者に愛され…すべての者に恐れられる。発売から30年、デイヴィ・ジョーンズのロッカーから呼び戻されたキャプテン・クロウが、新たな冒険へ…今度は最新のハードウェアで。',
+  play: 'ブラウザでプレイ', also: 'ダウンロード',
+  disclaimer: 'Claw 2 は非公式のファンプロジェクトです。Captain Claw は1997年にMonolith Productionsが制作しました。',
+  flags: '国旗アイコン: Freepik, flaticon.com'
+};
+var os = site.detectOS();
+var mine = os && document.querySelector('#platforms a[data-os="' + os + '"]');
+if (mine) mine.className = 'mine';
+site.onLanguage(site.applyText);
+site.applyText();
+})();
+</script>
+</body>
+</html>

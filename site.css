@@ -1,0 +1,36 @@
+/* Bookman Old Style from the game's BaseAssets/FONTS. */
+@font-face{font-family:"Claw Bookman";src:local("Bookman Old Style"),local("BookmanOldStyle"),url(fonts/bookman.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Claw Bookman";src:local("Bookman Old Style Bold"),local("BookmanOldStyle-Bold"),url(fonts/bookman-bold.woff) format("woff");font-weight:700;font-display:swap}
+:root{--ink:#f8eccf;--muted:#c5bed8;--gold:#e9be6c;--gold-hi:#f5c66c;--deep:#080720;--line:#48405c;--serif:"Claw Bookman","Bookman Old Style",Georgia,"Times New Roman",serif;--sans:var(--serif)}
+*{box-sizing:border-box}
+html{background:var(--deep);color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{position:relative;margin:0;min-height:100vh;min-height:100svh}
+/* Night sea from the game's online menu, behind a soft glow and a dark fade. */
+body::before{content:"";position:fixed;z-index:-1;inset:0;background:radial-gradient(ellipse 55% 60% at 30% 45%,#3b2c7a55,transparent 70%),linear-gradient(#08072000 50%,#08072099),url(sea.webp) 50% 100%/cover no-repeat,var(--deep)}
+a{color:var(--gold)}
+img{max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.lang{position:fixed;z-index:10;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));display:flex;gap:4px;padding:4px;border-radius:22px;background:#0c0927b3}
+.lang button{display:block;width:30px;height:30px;padding:2px;border:0;border-radius:50%;background:none;cursor:pointer;opacity:.55;transition:opacity .15s,transform .15s,box-shadow .15s}
+.lang button:hover{opacity:1;transform:scale(1.08)}
+.lang button[aria-pressed="true"]{opacity:1;box-shadow:0 0 0 2px var(--gold),0 0 10px #e9be6c99}
+.lang img{display:block;width:100%;height:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 24px;border:1px solid #8d86ab;border-radius:4px;background:#191835cc;color:var(--ink);font:17px var(--serif);letter-spacing:.08em;text-decoration:none;cursor:pointer;transition:transform .15s,border-color .15s,background .15s,box-shadow .15s}
+.btn:hover{border-color:var(--gold);background:#2a2550}
+.btn:active{transform:translateY(1px)}
+.btn.gold{border-color:#ffe1a3;background:linear-gradient(#f4d48c,#c99642);color:#24170b;font-weight:700;box-shadow:0 8px 30px #e9ae4b40,inset 0 1px 0 #fff6}
+.btn.gold:hover{background:linear-gradient(#f9df9f,#d8a54e);box-shadow:0 10px 38px #e9ae4b66,inset 0 1px 0 #fff6}
+.btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.btn svg{width:20px;height:20px;flex:none}
+.icon{fill:currentColor}
+.stroke{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.platform-links{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.platform-links a{display:grid;justify-items:center;gap:4px;width:68px;padding:10px 4px 8px;border:1px solid transparent;border-radius:8px;color:var(--muted);font:12px var(--sans);text-decoration:none;transition:color .15s,border-color .15s,background .15s}
+.platform-links a svg{width:28px;height:28px}
+.platform-links a:hover,.platform-links a[aria-current="page"]{color:var(--ink);border-color:#e9be6c66;background:#ffffff0a}
+.platform-links a.mine{color:var(--gold)}
+footer{padding:18px 20px calc(18px + env(safe-area-inset-bottom));color:#ffffff70;font:12px/1.5 Roboto,system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;text-align:center}
+footer a{color:inherit}
+body.pointing .lang{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:480px){.platform-links{gap:4px}.platform-links a{width:58px}.lang{gap:2px;padding:3px}.lang button{width:26px;height:26px}}

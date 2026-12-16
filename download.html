@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0927">
+<title>Download Claw 2</title>
+<meta name="description" content="Download Claw 2 for Windows, macOS, Linux, Android and iOS.">
+<link rel="canonical" href="https://captainclawnet.github.io/download.html">
+<link rel="icon" type="image/png" sizes="512x512" href="/Claw2/icons/claw-512.png">
+<link rel="apple-touch-icon" href="/Claw2/icons/claw-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Download Claw 2">
+<meta property="og:description" content="Claw 2 for Windows, macOS, Linux, Android and iOS.">
+<meta property="og:url" content="https://captainclawnet.github.io/download.html">
+<meta property="og:image" content="https://captainclawnet.github.io/Claw2/icons/claw-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="site.css">
+<style>
+.top{display:flex;align-items:center;gap:16px;padding:max(8px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));min-height:60px}
+.home{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font:14px var(--sans);text-decoration:none}
+.home svg{width:18px;height:18px}
+.home img{height:44px;width:auto}
+.home:hover{color:var(--ink)}
+.wrap{width:min(1080px,100% - 40px);margin:0 auto;padding:clamp(24px,5vh,56px) 0 32px}
+.platform-links{justify-content:center;margin-bottom:clamp(24px,4vh,40px)}
+.main{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,36px);align-items:center;padding:clamp(22px,3vw,36px);border:1px solid #e9be6c88;border-radius:6px;background:linear-gradient(110deg,#78523344,#191835d9 55%);box-shadow:0 20px 60px #0007}
+.main-icon{position:relative;width:clamp(84px,11vw,120px);aspect-ratio:1}
+.main-icon img{display:block;width:100%;height:100%;filter:drop-shadow(0 8px 18px #000a)}
+.os-badge{position:absolute;right:-4px;bottom:-4px;display:grid;place-items:center;width:38%;aspect-ratio:1;border:2px solid var(--gold);border-radius:50%;background:#191835;color:var(--ink);box-shadow:0 4px 10px #0009}
+.os-badge svg{width:56%;height:56%}
+h1{margin:0;font:400 clamp(26px,3.6vw,40px)/1.15 var(--serif);letter-spacing:.03em}
+.req{margin:6px 0 0;color:var(--muted);font-size:15px}
+.status{margin:14px 0 0;font-size:16px}
+.status strong{color:var(--gold);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:18px}
+.meta{color:#ffffff88;font-size:13px}
+.steps{display:grid;align-content:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:28px 0 0;padding:0;list-style:none;counter-reset:step}
+.steps li{position:relative;padding:22px 20px 20px 66px;border:1px solid var(--line);border-radius:6px;background:#191835b8;counter-increment:step}
+.steps li::before{content:counter(step);position:absolute;left:18px;top:20px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#24170b;font:700 16px var(--serif)}
+.steps h2{margin:0 0 4px;font:400 19px var(--serif)}
+.steps p{margin:0;color:var(--muted);font-size:15px}
+code{padding:1px 6px;border-radius:3px;background:#0c0927;color:#f1dba8;font:13px ui-monospace,Consolas,monospace;word-break:break-all}
+.copy-row{display:flex;gap:6px;margin-top:10px}
+.copy-row input{flex:1;min-width:0;padding:7px 8px;border:1px solid var(--line);border-radius:3px;background:#0c0927;color:var(--muted);font:12px ui-monospace,Consolas,monospace}
+.copy-row button{padding:0 12px;border:1px solid var(--line);border-radius:3px;background:#2a2550;color:var(--ink);font:13px var(--sans);cursor:pointer}
+.browser{margin:28px 0 0;color:var(--muted);text-align:center;font-size:15px}
+/* Arrow pointing at the browser's download list after a download starts. */
+.pointer{position:fixed;z-index:20;display:flex;align-items:flex-start;gap:10px;pointer-events:none;opacity:0;transition:opacity .4s}
+.pointer.show{opacity:1}
+.pointer.desktop{top:6px;right:96px;flex-direction:row-reverse}
+.pointer.mobile{bottom:16px;left:50%;transform:translateX(-50%);flex-direction:column-reverse;align-items:center}
+.pointer svg{width:88px;height:88px;color:var(--gold);filter:drop-shadow(0 4px 12px #000c);animation:nudge 1.1s ease-in-out infinite}
+.pointer.mobile svg{width:56px;height:56px;animation-name:nudge-down}
+.pointer span{margin-top:62px;padding:8px 14px;border-radius:6px;background:var(--gold);color:#24170b;font:600 15px var(--sans);white-space:nowrap;box-shadow:0 6px 20px #0009}
+.pointer.mobile span{margin:0}
+@keyframes nudge{50%{transform:translate(6px,-6px)}}
+@keyframes nudge-down{50%{transform:translateY(8px)}}
+@media (max-width:600px){.main{grid-template-columns:1fr;text-align:center}.main-icon{margin:0 auto}.actions{justify-content:center}.btn{width:100%}}
+</style>
+</head>
+<body>
+<div class="lang" role="group" aria-label="Language"></div>
+<header class="top"><a class="home" href="./"><svg class="icon" aria-hidden="true"><use href="icons.svg#back"/></svg><img src="logo2.webp" width="1600" height="797" alt="Claw 2"></a></header>
+<main class="wrap">
+<ul class="platform-links" id="platforms">
+<li><a href="?os=windows" data-os="windows"><svg class="icon" aria-hidden="true"><use href="icons.svg#windows"/></svg>Windows</a></li>
+<li><a href="?os=macos" data-os="macos"><svg class="icon" aria-hidden="true"><use href="icons.svg#macos"/></svg>macOS</a></li>
+<li><a href="?os=linux" data-os="linux"><svg class="icon" aria-hidden="true"><use href="icons.svg#linux"/></svg>Linux</a></li>
+<li><a href="?os=android" data-os="android"><svg class="icon" aria-hidden="true"><use href="icons.svg#android"/></svg>Android</a></li>
+<li><a href="?os=ios" data-os="ios"><svg class="icon" aria-hidden="true"><use href="icons.svg#ios"/></svg>iOS</a></li>
+</ul>
+<div id="panel">
+<section class="main" aria-live="polite">
+<div class="main-icon"><img src="app-icon.webp" width="256" height="256" alt=""><span class="os-badge"><svg class="icon" aria-hidden="true"><use id="main-icon" href="icons.svg#windows"/></svg></span></div>
+<div>
+<h1 id="title">Claw 2</h1>
+<p class="req" id="req"></p>
+<p class="status" id="status"></p>
+<div class="actions"><a class="btn gold" id="get" href="#"><svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg><span id="get-label"></span></a><span class="meta" id="meta"></span></div>
+</div>
+</section>
+<ol class="steps" id="steps"></ol>
+</div>
+<p class="browser"><span data-i18n="noInstall">Rather not install anything?</span> <a href="/Claw2/" data-i18n="playBrowser">Play in your browser</a></p>
+</main>
+<div class="pointer" id="pointer" aria-hidden="true"><svg viewBox="0 0 24 24" class="stroke"><path id="pointer-path" d="M5 19L19 5M9 5h10v10"/></svg><span id="pointer-text"></span></div>
+<footer><span data-i18n="disclaimer">Claw 2 is an unofficial fan project. Captain Claw was created by Monolith Productions in 1997.</span><br><a href="https://www.flaticon.com/authors/freepik" rel="noopener" data-i18n="flags">Flag icons by Freepik from flaticon.com</a></footer>
+<script src="site.js"></script>
+<script>
+(function () {
+var site = window.ClawSite;
+var files = {windows: 'Claw2-windows-x64.exe', macos: 'Claw2-macos-arm64.zip', linux: 'Claw2-linux-x64.tar.gz', android: 'Claw2-android-arm64.apk'};
+var names = {windows: 'Windows', macos: 'macOS', linux: 'Linux', android: 'Android', ios: 'iOS / iPadOS'};
+site.text.en = {
+  pageTitle: 'Download Claw 2', forOS: 'Claw 2 for {os}',
+  req: {windows: 'Windows 10 or 11, 64-bit', macos: 'macOS 11 or newer, Apple Silicon (M1 and later)', linux: '64-bit x86 desktop Linux',
+    android: '64-bit ARM phone or tablet', ios: 'iPhone or iPad with iOS 15 or newer, installed through SideStore'},
+  starting: 'Your download will start in a moment…', started: '<strong>Your download has started.</strong> Follow the steps below to install the game.',
+  ready: 'Download the file, then follow the steps below.', none: 'The first downloadable release is on its way. Until then, play in your browser.',
+  missing: 'This platform is not in the latest release yet.', iosStatus: 'iOS has no direct download. SideStore installs the game and signs it with your own Apple ID.',
+  download: 'Download', again: 'Download again', addSource: 'Add the source to SideStore', copy: 'Copy', copied: 'Copied',
+  version: '{v}, released {d}', here: 'Your download is here', hereMobile: 'Your download appears here',
+  noInstall: 'Rather not install anything?', playBrowser: 'Play in your browser',
+  disclaimer: 'Claw 2 is an unofficial fan project. Captain Claw was created by Monolith Productions in 1997.',
+  flags: 'Flag icons by Freepik from flaticon.com',
+  steps: {
+    windows: [['Pick a folder', 'Move {file} into a folder of its own, for example Games\\Claw2. The game keeps its data next to it.'],
+      ['Run it', 'Double-click the file. If SmartScreen warns you, click More info, then Run anyway.'],
+      ['Play', 'The game fetches its data on first launch and keeps itself updated.']],
+    macos: [['Open the download', 'Safari unzips {file} for you. In other browsers, double-click it in Downloads.'],
+      ['Move it to Applications', 'Drag Claw 2 into your Applications folder.'],
+      ['Allow the first launch', 'macOS will refuse to open it the first time. Go to System Settings › Privacy & Security and click Open Anyway.']],
+    linux: [['Extract the archive', 'Run {code:tar -xzf Claw2-linux-x64.tar.gz} in your downloads folder.'],
+      ['Start the game', 'Run {code:./Claw2/Claw2}, or open it from your file manager.'],
+      ['Play', 'The game fetches its data on first launch and keeps itself updated.']],
+    android: [['Open the APK', 'Tap the finished download in the notification, or open {file} from Downloads.'],
+      ['Allow the install', 'When asked, allow your browser to install unknown apps. You can turn this off again afterwards.'],
+      ['Install and play', 'Tap Install, then Open. The game tells you when an update is ready.']],
+    ios: [['Install SideStore', 'Follow the guide at {link:https://sidestore.io|sidestore.io}. Its first setup needs a computer once.'],
+      ['Add the Claw 2 source', 'Tap the button above, or add this source in SideStore by hand:{copy}'],
+      ['Install Claw 2', 'Open the source in SideStore and install Claw 2. SideStore renews the signature every week and shows new versions.']]
+  }
+};
+site.text.pl = {
+  pageTitle: 'Pobierz Claw 2', forOS: 'Claw 2 na {os}',
+  req: {windows: 'Windows 10 lub 11, 64-bitowy', macos: 'macOS 11 lub nowszy, Apple Silicon (M1 i nowsze)', linux: '64-bitowy Linux na komputer x86',
+    android: '64-bitowy telefon lub tablet z procesorem ARM', ios: 'iPhone lub iPad z iOS 15 lub nowszym, instalacja przez SideStore'},
+  starting: 'Pobieranie zaraz się rozpocznie…', started: '<strong>Pobieranie się rozpoczęło.</strong> Zainstaluj grę według kroków poniżej.',
+  ready: 'Pobierz plik i wykonaj kroki poniżej.', none: 'Pierwsze wydanie do pobrania jest w drodze. Do tego czasu zagraj w przeglądarce.',
+  missing: 'Tej platformy nie ma jeszcze w najnowszym wydaniu.', iosStatus: 'Na iOS nie ma bezpośredniego pobierania. SideStore zainstaluje grę i podpisze ją Twoim własnym Apple ID.',
+  download: 'Pobierz', again: 'Pobierz ponownie', addSource: 'Dodaj źródło do SideStore', copy: 'Kopiuj', copied: 'Skopiowano',
+  version: '{v}, wydana {d}', here: 'Tu jest Twój plik', hereMobile: 'Tu pojawi się Twój plik',
+  noInstall: 'Wolisz niczego nie instalować?', playBrowser: 'Graj w przeglądarce',
+  disclaimer: 'Claw 2 to nieoficjalny projekt fanowski. Captain Claw został stworzony przez Monolith Productions w 1997 roku.',
+  flags: 'Ikony flag: Freepik, flaticon.com',
+  steps: {
+    windows: [['Wybierz folder', 'Przenieś {file} do osobnego folderu, np. Gry\\Claw2. Gra trzyma swoje dane obok pliku.'],
+      ['Uruchom', 'Kliknij plik dwukrotnie. Jeśli SmartScreen ostrzeże, kliknij „Więcej informacji”, a potem „Uruchom mimo to”.'],
+      ['Graj', 'Przy pierwszym uruchomieniu gra pobierze dane i sama będzie się aktualizować.']],
+    macos: [['Otwórz pobrany plik', 'Safari sam rozpakuje {file}. W innych przeglądarkach kliknij go dwukrotnie w Pobranych.'],
+      ['Przenieś do Aplikacji', 'Przeciągnij Claw 2 do folderu Aplikacje.'],
+      ['Zezwól na pierwsze uruchomienie', 'Za pierwszym razem macOS odmówi otwarcia. Wejdź w Ustawienia systemowe › Prywatność i ochrona i kliknij „Otwórz mimo to”.']],
+    linux: [['Rozpakuj archiwum', 'Uruchom {code:tar -xzf Claw2-linux-x64.tar.gz} w folderze z pobranymi plikami.'],
+      ['Uruchom grę', 'Uruchom {code:./Claw2/Claw2} albo otwórz grę z menedżera plików.'],
+      ['Graj', 'Przy pierwszym uruchomieniu gra pobierze dane i sama będzie się aktualizować.']],
+    android: [['Otwórz plik APK', 'Stuknij ukończone pobieranie w powiadomieniu albo otwórz {file} z Pobranych.'],
+      ['Zezwól na instalację', 'Gdy telefon zapyta, zezwól przeglądarce na instalowanie nieznanych aplikacji. Potem możesz to wyłączyć.'],
+      ['Zainstaluj i graj', 'Stuknij Zainstaluj, a potem Otwórz. Gra sama powie, kiedy jest aktualizacja.']],
+    ios: [['Zainstaluj SideStore', 'Postępuj według instrukcji na {link:https://sidestore.io|sidestore.io}. Pierwsza konfiguracja jednorazowo wymaga komputera.'],
+      ['Dodaj źródło Claw 2', 'Stuknij przycisk powyżej albo dodaj to źródło w SideStore ręcznie:{copy}'],
+      ['Zainstaluj Claw 2', 'Otwórz źródło w SideStore i zainstaluj Claw 2. SideStore co tydzień odnawia podpis i pokazuje nowe wersje.']]
+  }
+};
+site.text.de = {
+  pageTitle: 'Claw 2 herunterladen', forOS: 'Claw 2 für {os}',
+  req: {windows: 'Windows 10 oder 11, 64 Bit', macos: 'macOS 11 oder neuer, Apple Silicon (M1 und neuer)', linux: '64-Bit-x86-Desktop-Linux',
+    android: '64-Bit-ARM-Handy oder -Tablet', ios: 'iPhone oder iPad mit iOS 15 oder neuer, Installation über SideStore'},
+  starting: 'Dein Download startet gleich…', started: '<strong>Dein Download hat begonnen.</strong> Folge den Schritten unten, um das Spiel zu installieren.',
+  ready: 'Lade die Datei herunter und folge dann den Schritten unten.', none: 'Die erste Version zum Herunterladen ist unterwegs. Bis dahin kannst du im Browser spielen.',
+  missing: 'Diese Plattform ist in der neuesten Version noch nicht enthalten.', iosStatus: 'Für iOS gibt es keinen direkten Download. SideStore installiert das Spiel und signiert es mit deiner eigenen Apple-ID.',
+  download: 'Herunterladen', again: 'Erneut herunterladen', addSource: 'Quelle zu SideStore hinzufügen', copy: 'Kopieren', copied: 'Kopiert',
+  version: '{v}, veröffentlicht am {d}', here: 'Hier ist dein Download', hereMobile: 'Hier erscheint dein Download',
+  noInstall: 'Lieber nichts installieren?', playBrowser: 'Im Browser spielen',
+  disclaimer: 'Claw 2 ist ein inoffizielles Fanprojekt. Captain Claw wurde 1997 von Monolith Productions entwickelt.',
+  flags: 'Flaggensymbole von Freepik, flaticon.com',
+  steps: {
+    windows: [['Ordner wählen', 'Verschiebe {file} in einen eigenen Ordner, zum Beispiel Spiele\\Claw2. Das Spiel legt seine Daten daneben ab.'],
+      ['Starten', 'Doppelklicke auf die Datei. Wenn SmartScreen warnt, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.'],
+      ['Spielen', 'Beim ersten Start lädt das Spiel seine Daten und hält sich danach selbst aktuell.']],
+    macos: [['Download öffnen', 'Safari entpackt {file} automatisch. In anderen Browsern doppelklickst du die Datei im Ordner „Downloads“.'],
+      ['In Programme verschieben', 'Ziehe Claw 2 in deinen Ordner „Programme“.'],
+      ['Ersten Start erlauben', 'Beim ersten Mal verweigert macOS das Öffnen. Gehe zu Systemeinstellungen › Datenschutz & Sicherheit und klicke auf „Trotzdem öffnen“.']],
+    linux: [['Archiv entpacken', 'Führe {code:tar -xzf Claw2-linux-x64.tar.gz} in deinem Download-Ordner aus.'],
+      ['Spiel starten', 'Führe {code:./Claw2/Claw2} aus oder öffne es im Dateimanager.'],
+      ['Spielen', 'Beim ersten Start lädt das Spiel seine Daten und hält sich danach selbst aktuell.']],
+    android: [['APK öffnen', 'Tippe auf den fertigen Download in der Benachrichtigung oder öffne {file} unter „Downloads“.'],
+      ['Installation erlauben', 'Erlaube deinem Browser auf Nachfrage, unbekannte Apps zu installieren. Danach kannst du das wieder abschalten.'],
+      ['Installieren und spielen', 'Tippe auf „Installieren“ und dann auf „Öffnen“. Das Spiel meldet sich, wenn ein Update bereitsteht.']],
+    ios: [['SideStore installieren', 'Folge der Anleitung auf {link:https://sidestore.io|sidestore.io}. Die erste Einrichtung braucht einmalig einen Computer.'],
+      ['Claw-2-Quelle hinzufügen', 'Tippe auf die Schaltfläche oben oder füge diese Quelle in SideStore von Hand hinzu:{copy}'],
+      ['Claw 2 installieren', 'Öffne die Quelle in SideStore und installiere Claw 2. SideStore erneuert die Signatur jede Woche und zeigt neue Versionen an.']]
+  }
+};
+site.text.es = {
+  pageTitle: 'Descargar Claw 2', forOS: 'Claw 2 para {os}',
+  req: {windows: 'Windows 10 u 11, 64 bits', macos: 'macOS 11 o posterior, Apple Silicon (M1 o posterior)', linux: 'Linux de escritorio x86 de 64 bits',
+    android: 'Móvil o tableta ARM de 64 bits', ios: 'iPhone o iPad con iOS 15 o posterior, instalado con SideStore'},
+  starting: 'Tu descarga empezará en un momento…', started: '<strong>Tu descarga ha empezado.</strong> Sigue los pasos de abajo para instalar el juego.',
+  ready: 'Descarga el archivo y sigue los pasos de abajo.', none: 'La primera versión descargable está en camino. Mientras tanto, juega en el navegador.',
+  missing: 'Esta plataforma aún no está en la última versión.', iosStatus: 'En iOS no hay descarga directa. SideStore instala el juego y lo firma con tu propio Apple ID.',
+  download: 'Descargar', again: 'Descargar de nuevo', addSource: 'Añadir la fuente a SideStore', copy: 'Copiar', copied: 'Copiado',
+  version: '{v}, publicada el {d}', here: 'Tu descarga está aquí', hereMobile: 'Tu descarga aparecerá aquí',
+  noInstall: '¿Prefieres no instalar nada?', playBrowser: 'Jugar en el navegador',
+  disclaimer: 'Claw 2 es un proyecto no oficial hecho por fans. Captain Claw fue creado por Monolith Productions en 1997.',
+  flags: 'Iconos de banderas de Freepik, flaticon.com',
+  steps: {
+    windows: [['Elige una carpeta', 'Mueve {file} a una carpeta propia, por ejemplo Juegos\\Claw2. El juego guarda sus datos junto al archivo.'],
+      ['Ejecútalo', 'Haz doble clic en el archivo. Si SmartScreen te avisa, haz clic en «Más información» y luego en «Ejecutar de todas formas».'],
+      ['Juega', 'La primera vez el juego descarga sus datos y después se mantiene actualizado solo.']],
+    macos: [['Abre la descarga', 'Safari descomprime {file} por ti. En otros navegadores, haz doble clic en él en Descargas.'],
+      ['Muévelo a Aplicaciones', 'Arrastra Claw 2 a tu carpeta Aplicaciones.'],
+      ['Permite la primera apertura', 'La primera vez macOS no dejará abrirlo. Ve a Ajustes del Sistema › Privacidad y seguridad y haz clic en «Abrir igualmente».']],
+    linux: [['Extrae el archivo', 'Ejecuta {code:tar -xzf Claw2-linux-x64.tar.gz} en tu carpeta de descargas.'],
+      ['Inicia el juego', 'Ejecuta {code:./Claw2/Claw2} o ábrelo desde tu gestor de archivos.'],
+      ['Juega', 'La primera vez el juego descarga sus datos y después se mantiene actualizado solo.']],
+    android: [['Abre el APK', 'Toca la descarga terminada en la notificación o abre {file} desde Descargas.'],
+      ['Permite la instalación', 'Cuando te lo pida, permite que tu navegador instale aplicaciones desconocidas. Después puedes volver a desactivarlo.'],
+      ['Instala y juega', 'Toca Instalar y luego Abrir. El juego te avisará cuando haya una actualización.']],
+    ios: [['Instala SideStore', 'Sigue la guía de {link:https://sidestore.io|sidestore.io}. La primera configuración necesita un ordenador una sola vez.'],
+      ['Añade la fuente de Claw 2', 'Toca el botón de arriba o añade esta fuente a mano en SideStore:{copy}'],
+      ['Instala Claw 2', 'Abre la fuente en SideStore e instala Claw 2. SideStore renueva la firma cada semana y muestra las versiones nuevas.']]
+  }
+};
+site.text.br = {
+  pageTitle: 'Baixar Claw 2', forOS: 'Claw 2 para {os}',
+  req: {windows: 'Windows 10 ou 11, 64 bits', macos: 'macOS 11 ou mais recente, Apple Silicon (M1 ou mais recente)', linux: 'Linux para desktop x86 de 64 bits',
+    android: 'Celular ou tablet ARM de 64 bits', ios: 'iPhone ou iPad com iOS 15 ou mais recente, instalado pelo SideStore'},
+  starting: 'Seu download vai começar em instantes…', started: '<strong>Seu download começou.</strong> Siga os passos abaixo para instalar o jogo.',
+  ready: 'Baixe o arquivo e siga os passos abaixo.', none: 'A primeira versão para download está a caminho. Até lá, jogue no navegador.',
+  missing: 'Esta plataforma ainda não está na versão mais recente.', iosStatus: 'No iOS não há download direto. O SideStore instala o jogo e o assina com o seu próprio Apple ID.',
+  download: 'Baixar', again: 'Baixar novamente', addSource: 'Adicionar a fonte ao SideStore', copy: 'Copiar', copied: 'Copiado',
+  version: '{v}, lançada em {d}', here: 'Seu download está aqui', hereMobile: 'Seu download aparece aqui',
+  noInstall: 'Prefere não instalar nada?', playBrowser: 'Jogar no navegador',
+  disclaimer: 'Claw 2 é um projeto não oficial feito por fãs. Captain Claw foi criado pela Monolith Productions em 1997.',
+  flags: 'Ícones de bandeiras de Freepik, flaticon.com',
+  steps: {
+    windows: [['Escolha uma pasta', 'Mova {file} para uma pasta só dele, por exemplo Jogos\\Claw2. O jogo guarda os dados ao lado do arquivo.'],
+      ['Execute', 'Clique duas vezes no arquivo. Se o SmartScreen avisar, clique em “Mais informações” e depois em “Executar assim mesmo”.'],
+      ['Jogue', 'Na primeira vez o jogo baixa seus dados e depois se mantém atualizado sozinho.']],
+    macos: [['Abra o download', 'O Safari descompacta {file} para você. Em outros navegadores, clique duas vezes nele em Downloads.'],
+      ['Mova para Aplicativos', 'Arraste o Claw 2 para a pasta Aplicativos.'],
+      ['Permita a primeira abertura', 'Na primeira vez o macOS vai se recusar a abrir. Vá em Ajustes do Sistema › Privacidade e Segurança e clique em “Abrir Mesmo Assim”.']],
+    linux: [['Extraia o arquivo', 'Execute {code:tar -xzf Claw2-linux-x64.tar.gz} na sua pasta de downloads.'],
+      ['Inicie o jogo', 'Execute {code:./Claw2/Claw2} ou abra pelo gerenciador de arquivos.'],
+      ['Jogue', 'Na primeira vez o jogo baixa seus dados e depois se mantém atualizado sozinho.']],
+    android: [['Abra o APK', 'Toque no download concluído na notificação ou abra {file} em Downloads.'],
+      ['Permita a instalação', 'Quando pedir, permita que o navegador instale apps desconhecidos. Depois você pode desativar de novo.'],
+      ['Instale e jogue', 'Toque em Instalar e depois em Abrir. O jogo avisa quando houver uma atualização.']],
+    ios: [['Instale o SideStore', 'Siga o guia em {link:https://sidestore.io|sidestore.io}. A primeira configuração precisa de um computador uma única vez.'],
+      ['Adicione a fonte do Claw 2', 'Toque no botão acima ou adicione esta fonte manualmente no SideStore:{copy}'],
+      ['Instale o Claw 2', 'Abra a fonte no SideStore e instale o Claw 2. O SideStore renova a assinatura toda semana e mostra as novas versões.']]
+  }
+};
+site.text.ru = {
+  pageTitle: 'Скачать Claw 2', forOS: 'Claw 2 для {os}',
+  req: {windows: 'Windows 10 или 11, 64-бит', macos: 'macOS 11 или новее, Apple Silicon (M1 и новее)', linux: '64-битный Linux для настольных x86',
+    android: '64-битный ARM-телефон или планшет', ios: 'iPhone или iPad с iOS 15 или новее, установка через SideStore'},
+  starting: 'Загрузка сейчас начнётся…', started: '<strong>Загрузка началась.</strong> Чтобы установить игру, выполните шаги ниже.',
+  ready: 'Скачайте файл и выполните шаги ниже.', none: 'Первая версия для скачивания уже в пути. А пока играйте в браузере.',
+  missing: 'Этой платформы пока нет в последней версии.', iosStatus: 'Для iOS нет прямой загрузки. SideStore установит игру и подпишет её вашим Apple ID.',
+  download: 'Скачать', again: 'Скачать ещё раз', addSource: 'Добавить источник в SideStore', copy: 'Копировать', copied: 'Скопировано',
+  version: '{v}, выпущена {d}', here: 'Ваш файл здесь', hereMobile: 'Ваш файл появится здесь',
+  noInstall: 'Не хотите ничего устанавливать?', playBrowser: 'Играть в браузере',
+  disclaimer: 'Claw 2 — неофициальный фанатский проект. Captain Claw создан Monolith Productions в 1997 году.',
+  flags: 'Иконки флагов: Freepik, flaticon.com',
+  steps: {
+    windows: [['Выберите папку', 'Переместите {file} в отдельную папку, например Игры\\Claw2. Игра хранит свои данные рядом с ним.'],
+      ['Запустите', 'Дважды щёлкните по файлу. Если SmartScreen предупредит, нажмите «Подробнее», а затем «Выполнить в любом случае».'],
+      ['Играйте', 'При первом запуске игра скачает свои данные, а дальше будет обновляться сама.']],
+    macos: [['Откройте загрузку', 'Safari сам распакует {file}. В других браузерах дважды щёлкните по нему в папке «Загрузки».'],
+      ['Перенесите в Программы', 'Перетащите Claw 2 в папку «Программы».'],
+      ['Разрешите первый запуск', 'В первый раз macOS откажется открывать игру. Откройте Системные настройки › Конфиденциальность и безопасность и нажмите «Все равно открыть».']],
+    linux: [['Распакуйте архив', 'Выполните {code:tar -xzf Claw2-linux-x64.tar.gz} в папке загрузок.'],
+      ['Запустите игру', 'Выполните {code:./Claw2/Claw2} или откройте её из файлового менеджера.'],
+      ['Играйте', 'При первом запуске игра скачает свои данные, а дальше будет обновляться сама.']],
+    android: [['Откройте APK', 'Нажмите на завершённую загрузку в уведомлении или откройте {file} в «Загрузках».'],
+      ['Разрешите установку', 'Когда появится запрос, разрешите браузеру устанавливать неизвестные приложения. Потом это можно снова отключить.'],
+      ['Установите и играйте', 'Нажмите «Установить», затем «Открыть». Игра сама сообщит, когда выйдет обновление.']],
+    ios: [['Установите SideStore', 'Следуйте инструкции на {link:https://sidestore.io|sidestore.io}. Для первой настройки один раз понадобится компьютер.'],
+      ['Добавьте источник Claw 2', 'Нажмите кнопку выше или добавьте этот источник в SideStore вручную:{copy}'],
+      ['Установите Claw 2', 'Откройте источник в SideStore и установите Claw 2. SideStore каждую неделю обновляет подпись и показывает новые версии.']]
+  }
+};
+site.text.jp = {
+  pageTitle: 'Claw 2 をダウンロード', forOS: '{os} 版 Claw 2',
+  req: {windows: 'Windows 10 / 11(64ビット)', macos: 'macOS 11 以降、Apple シリコン(M1 以降)', linux: '64ビット x86 デスクトップ Linux',
+    android: '64ビット ARM のスマートフォンまたはタブレット', ios: 'iOS 15 以降の iPhone / iPad(SideStore でインストール)'},
+  starting: 'まもなくダウンロードが始まります…', started: '<strong>ダウンロードが始まりました。</strong>下の手順でゲームをインストールしてください。',
+  ready: 'ファイルをダウンロードして、下の手順に進んでください。', none: '最初のダウンロード版は準備中です。それまではブラウザでプレイできます。',
+  missing: 'このプラットフォームは最新リリースにまだ含まれていません。', iosStatus: 'iOS には直接ダウンロードはありません。SideStore がゲームをインストールし、あなたの Apple ID で署名します。',
+  download: 'ダウンロード', again: 'もう一度ダウンロード', addSource: 'SideStore にソースを追加', copy: 'コピー', copied: 'コピーしました',
+  version: '{v}({d} リリース)', here: 'ダウンロードはここ', hereMobile: 'ダウンロードはここに表示されます',
+  noInstall: 'インストールしたくない場合は', playBrowser: 'ブラウザでプレイ',
+  disclaimer: 'Claw 2 は非公式のファンプロジェクトです。Captain Claw は1997年にMonolith Productionsが制作しました。',
+  flags: '国旗アイコン: Freepik, flaticon.com',
+  steps: {
+    windows: [['フォルダーを選ぶ', '{file} を専用のフォルダー(例: Games\\Claw2)に移動します。ゲームのデータはその横に保存されます。'],
+      ['実行する', 'ファイルをダブルクリックします。SmartScreen の警告が出たら「詳細情報」→「実行」をクリックします。'],
+      ['プレイ', '初回起動時にゲームがデータをダウンロードし、その後は自動で更新されます。']],
+    macos: [['ダウンロードを開く', 'Safari では {file} が自動で展開されます。ほかのブラウザでは「ダウンロード」でダブルクリックします。'],
+      ['アプリケーションに移動', 'Claw 2 を「アプリケーション」フォルダーにドラッグします。'],
+      ['初回起動を許可', '初回は macOS が起動を拒否します。システム設定 › プライバシーとセキュリティ で「このまま開く」をクリックします。']],
+    linux: [['アーカイブを展開', 'ダウンロードフォルダーで {code:tar -xzf Claw2-linux-x64.tar.gz} を実行します。'],
+      ['ゲームを起動', '{code:./Claw2/Claw2} を実行するか、ファイルマネージャーから開きます。'],
+      ['プレイ', '初回起動時にゲームがデータをダウンロードし、その後は自動で更新されます。']],
+    android: [['APK を開く', '通知の完了したダウンロードをタップするか、「ダウンロード」から {file} を開きます。'],
+      ['インストールを許可', '確認されたら、ブラウザに不明なアプリのインストールを許可します。あとで元に戻せます。'],
+      ['インストールしてプレイ', '「インストール」→「開く」をタップします。アップデートがあるとゲームが知らせます。']],
+    ios: [['SideStore をインストール', '{link:https://sidestore.io|sidestore.io} のガイドに従ってください。最初の設定だけパソコンが必要です。'],
+      ['Claw 2 のソースを追加', '上のボタンをタップするか、SideStore でこのソースを手動で追加します:{copy}'],
+      ['Claw 2 をインストール', 'SideStore でソースを開いて Claw 2 をインストールします。SideStore は毎週署名を更新し、新しいバージョンを表示します。']]
+  }
+};
+
+var params = window.URLSearchParams ? new URLSearchParams(location.search) : null;
+var requested = params && params.get('os');
+var os = names[requested] ? requested : (site.detectOS() || 'windows');
+var autoStart = !!(params && params.get('start')) && os !== 'ios';
+// A reload should not download the file again.
+if (autoStart && history.replaceState) history.replaceState(null, '', '?os=' + os);
+var releaseResult = null, started = false;
+
+function fill(template, values) {
+  return template.replace(/\{(\w+)\}/g, function (_, key) { return values[key] !== undefined ? values[key] : ''; });
+}
+function richText(node, template) {
+  // {file}, {code:text}, {link:url|label} and {copy} without innerHTML of translated text.
+  node.textContent = '';
+  var parts = template.split(/(\{[^}]+\})/);
+  for (var i = 0; i < parts.length; i++) {
+    var part = parts[i], match = /^\{(\w+)(?::(.*))?\}$/.exec(part);
+    if (!match) { if (part) node.appendChild(document.createTextNode(part)); continue; }
+    if (match[1] === 'file') { var code = document.createElement('code'); code.textContent = files[os]; node.appendChild(code); }
+    else if (match[1] === 'code') { code = document.createElement('code'); code.textContent = match[2]; node.appendChild(code); }
+    else if (match[1] === 'link') {
+      var link = document.createElement('a'), bits = match[2].split('|');
+      link.href = bits[0]; link.textContent = bits[1]; link.rel = 'noopener'; node.appendChild(link);
+    } else if (match[1] === 'copy') node.appendChild(copyRow());
+  }
+}
+function copyRow() {
+  var row = document.createElement('div'), input = document.createElement('input'), button = document.createElement('button');
+  row.className = 'copy-row';
+  input.readOnly = true; input.value = site.altstoreSource; input.setAttribute('aria-label', 'Source URL');
+  button.type = 'button'; button.textContent = site.t('copy');
+  button.addEventListener('click', function () {
+    var done = function () { button.textContent = site.t('copied'); setTimeout(function () { button.textContent = site.t('copy'); }, 1600); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(input.value).then(done, function () { input.select(); });
+    else { input.select(); if (document.execCommand('copy')) done(); }
+  });
+  row.appendChild(input); row.appendChild(button);
+  return row;
+}
+function assetURL() {
+  var release = releaseResult && releaseResult.release;
+  var asset = site.findAsset(release, files[os]);
+  return asset ? asset.url : site.latestURL(files[os]);
+}
+function render() {
+  site.applyText();
+  document.title = site.t('pageTitle') + ' — ' + names[os];
+  document.getElementById('main-icon').setAttribute('href', 'icons.svg#' + os);
+  document.getElementById('title').textContent = fill(site.t('forOS'), {os: names[os]});
+  document.getElementById('req').textContent = site.t('req')[os];
+  var links = document.querySelectorAll('#platforms a');
+  for (var i = 0; i < links.length; i++) {
+    if (links[i].getAttribute('data-os') === os) links[i].setAttribute('aria-current', 'page');
+    else links[i].removeAttribute('aria-current');
+  }
+  var status = document.getElementById('status'), get = document.getElementById('get');
+  var label = document.getElementById('get-label'), meta = document.getElementById('meta');
+  var state = releaseResult ? releaseResult.state : 'loading';
+  var release = releaseResult && releaseResult.release;
+  var asset = os === 'ios' ? site.findAsset(release, 'Claw2-ios-arm64-unsigned.ipa') : site.findAsset(release, files[os]);
+  var missing = state === 'none' || (state === 'ready' && !asset);
+  meta.textContent = '';
+  if (state === 'ready' && asset) {
+    meta.textContent = fill(site.t('version'), {v: release.tag_name, d: site.formatDate(release.published_at)})
+      + (os === 'ios' ? '' : ' · ' + site.formatSize(asset.size));
+  }
+  if (os === 'ios') {
+    get.href = 'sidestore://source?url=' + site.altstoreSource;
+    label.textContent = site.t('addSource');
+    status.textContent = state === 'none' ? site.t('none') : site.t('iosStatus');
+  } else {
+    get.href = assetURL();
+    label.textContent = started ? site.t('again') : site.t('download');
+    if (state === 'none') status.textContent = site.t('none');
+    else if (missing) status.textContent = site.t('missing');
+    else if (started) status.innerHTML = site.t('started');
+    else status.textContent = autoStart ? site.t('starting') : site.t('ready');
+  }
+  if (missing) { get.setAttribute('aria-disabled', 'true'); get.setAttribute('tabindex', '-1'); }
+  else { get.removeAttribute('aria-disabled'); get.removeAttribute('tabindex'); }
+  var steps = document.getElementById('steps');
+  steps.textContent = '';
+  var list = site.t('steps')[os];
+  for (i = 0; i < list.length; i++) {
+    var item = document.createElement('li'), heading = document.createElement('h2'), text = document.createElement('p');
+    heading.textContent = list[i][0];
+    richText(text, list[i][1]);
+    item.appendChild(heading); item.appendChild(text); steps.appendChild(item);
+  }
+  document.getElementById('pointer-text').textContent = site.isMobile() ? site.t('hereMobile') : site.t('here');
+}
+function showPointer() {
+  var pointer = document.getElementById('pointer');
+  var mobile = site.isMobile();
+  pointer.className = 'pointer ' + (mobile ? 'mobile' : 'desktop');
+  if (mobile) document.getElementById('pointer-path').setAttribute('d', 'M12 3v18M5 14l7 7 7-7');
+  setTimeout(function () { pointer.className += ' show'; if (!mobile) document.body.className += ' pointing'; }, 300);
+  setTimeout(function () { pointer.className = pointer.className.replace(' show', ''); document.body.className = document.body.className.replace(' pointing', ''); }, 12000);
+}
+function startDownload() {
+  if (started) return;
+  started = true;
+  // GitHub serves release files as attachments, so this page stays open.
+  location.href = assetURL();
+  render();
+  showPointer();
+}
+document.getElementById('get').addEventListener('click', function (event) {
+  if (os === 'ios' || this.getAttribute('aria-disabled')) return;
+  event.preventDefault();
+  started = false;
+  startDownload();
+});
+// Reserve the height of the tallest platform, so switching platforms
+// does not make the footer jump.
+function lockHeight() {
+  var panel = document.getElementById('panel'), current = os, tallest = 0;
+  panel.style.minHeight = '';
+  for (var key in names) {
+    os = key; render();
+    tallest = Math.max(tallest, panel.offsetHeight);
+  }
+  os = current; render();
+  panel.style.minHeight = tallest + 'px';
+}
+// Switch platforms in place: a page load would briefly show the previous state.
+function choose(next, push) {
+  if (!names[next] || next === os) return;
+  os = next; autoStart = false; started = false;
+  if (push && history.pushState) history.pushState(null, '', '?os=' + os);
+  render();
+}
+var platformLinks = document.querySelectorAll('#platforms a');
+for (var p = 0; p < platformLinks.length; p++) platformLinks[p].addEventListener('click', function (event) {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.button) return;
+  event.preventDefault();
+  choose(this.getAttribute('data-os'), true);
+});
+window.addEventListener('popstate', function () {
+  var query = window.URLSearchParams ? new URLSearchParams(location.search).get('os') : null;
+  choose(names[query] ? query : (site.detectOS() || 'windows'), false);
+});
+var resizeTimer;
+window.addEventListener('resize', function () { clearTimeout(resizeTimer); resizeTimer = setTimeout(lockHeight, 150); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(lockHeight);
+site.onLanguage(lockHeight);
+lockHeight();
+site.loadRelease(function (result) {
+  releaseResult = result;
+  lockHeight();
+  var release = result.release;
+  var available = result.state === 'error' || (result.state === 'ready' && site.findAsset(release, files[os]));
+  if (autoStart && available) setTimeout(startDownload, 700);
+});
+})();
+</script>
+</body>
+</html>
