@@ -14,4 +14,3 @@
 .doc strong{color:var(--ink)}
 .doc .other{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
 article[hidden]{display:none}
-footer .legal a{margin:0 6px}

@@ -31,6 +31,7 @@ img{max-width:100%;height:auto}
 .platform-links a.mine{color:var(--gold)}
 footer{padding:18px 20px calc(18px + env(safe-area-inset-bottom));color:#ffffff70;font:12px/1.5 Roboto,system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;text-align:center}
 footer a{color:inherit}
+footer .legal a{margin:0 6px}
 body.pointing .lang{opacity:0;pointer-events:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:480px){.platform-links{gap:4px}.platform-links a{width:58px}.lang{gap:2px;padding:3px}.lang button{width:26px;height:26px}}
