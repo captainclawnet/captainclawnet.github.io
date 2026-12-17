@@ -11,6 +11,13 @@
 <link rel="apple-touch-icon" href="/Claw2/icons/claw-192.png">
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="legal.css">
+<script>
+// Pick the language before the first paint so the page does not swap text and jump (same rules as site.js).
+(function(){var c=null,k=['en','pl','de','es','br','ru','jp'];try{c=localStorage.getItem('claw-home-lang')}catch(e){}
+if(k.indexOf(c)<0){c='en';var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en'];
+for(var i=0;i<a.length;i++){var b=String(a[i]).toLowerCase().split('-')[0];b=b==='pt'?'br':b==='ja'?'jp':b;if(k.indexOf(b)>=0){c=b;break}}}
+document.documentElement.setAttribute('data-lang',c)})();
+</script>
 </head>
 <body>
 <div class="lang" role="group" aria-label="Language"></div>
@@ -51,7 +58,7 @@
 <p>We may update these terms; the current version is always on this page. Polish law applies, without limiting the protection given by the law of the country where you live. Contact: open an issue at <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
 </article>
 
-<article lang="pl" data-lang="pl" hidden>
+<article lang="pl" data-lang="pl">
 <h1>Regulamin</h1>
 <p class="updated">Ostatnia aktualizacja: 17 grudnia 2026</p>
 <p>Ten regulamin dotyczy Claw 2: gry w przeglądarce, wersji do pobrania, funkcji online (gra wieloosobowa, lobby, rankingi) oraz Aktywności Claw 2 na Discordzie. Grając, akceptujesz go. Jeśli się z nim nie zgadzasz, nie korzystaj z gry.</p>
@@ -86,7 +93,7 @@
 <p>Możemy aktualizować ten regulamin; aktualna wersja jest zawsze na tej stronie. Obowiązuje prawo polskie, bez ograniczania ochrony, jaką daje Ci prawo kraju, w którym mieszkasz. Kontakt: zgłoszenie na <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
 </article>
 
-<article lang="de" data-lang="de" hidden>
+<article lang="de" data-lang="de">
 <h1>Nutzungsbedingungen</h1>
 <p class="updated">Zuletzt aktualisiert: 17. Dezember 2026</p>
 <p>Diese Bedingungen gelten für Claw 2: das Browserspiel, die herunterladbaren Versionen, die Online-Funktionen (Mehrspieler, Lobbys, Bestenlisten) und die Claw-2-Aktivität auf Discord. Mit dem Spielen akzeptierst du sie. Wenn du nicht einverstanden bist, nutze das Spiel bitte nicht.</p>
@@ -113,7 +120,7 @@
 <p>Wir können diese Bedingungen aktualisieren; die aktuelle Fassung steht immer auf dieser Seite. Es gilt polnisches Recht, ohne den Schutz einzuschränken, den dir das Recht deines Wohnsitzlandes gewährt. Kontakt: ein Issue auf <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a> eröffnen.</p>
 </article>
 
-<article lang="es" data-lang="es" hidden>
+<article lang="es" data-lang="es">
 <h1>Términos del servicio</h1>
 <p class="updated">Última actualización: 17 de diciembre de 2026</p>
 <p>Estos términos se aplican a Claw 2: el juego de navegador, las versiones descargables, las funciones en línea (multijugador, salas, clasificaciones) y la Actividad de Claw 2 en Discord. Al jugar, los aceptas. Si no estás de acuerdo, no uses el juego.</p>
@@ -140,7 +147,7 @@
 <p>Podemos actualizar estos términos; la versión vigente está siempre en esta página. Se aplica la ley polaca, sin limitar la protección que te otorga la ley del país donde vives. Contacto: abre una incidencia en <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
 </article>
 
-<article lang="pt-BR" data-lang="br" hidden>
+<article lang="pt-BR" data-lang="br">
 <h1>Termos de serviço</h1>
 <p class="updated">Última atualização: 17 de dezembro de 2026</p>
 <p>Estes termos valem para o Claw 2: o jogo no navegador, as versões para download, os recursos online (multijogador, salas, classificações) e a Atividade do Claw 2 no Discord. Ao jogar, você os aceita. Se não concordar, não use o jogo.</p>
@@ -167,7 +174,7 @@
 <p>Podemos atualizar estes termos; a versão atual está sempre nesta página. Aplica-se a lei polonesa, sem limitar a proteção que a lei do país onde você mora lhe garante. Contato: abra uma issue em <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
 </article>
 
-<article lang="ru" data-lang="ru" hidden>
+<article lang="ru" data-lang="ru">
 <h1>Условия использования</h1>
 <p class="updated">Последнее обновление: 17 декабря 2026 г.</p>
 <p>Эти условия относятся к Claw 2: браузерной игре, загружаемым версиям, сетевым функциям (сетевая игра, лобби, таблицы рекордов) и Активности Claw 2 в Discord. Играя, вы их принимаете. Если вы не согласны, пожалуйста, не пользуйтесь игрой.</p>
@@ -194,7 +201,7 @@
 <p>Мы можем обновлять эти условия; актуальная версия всегда находится на этой странице. Применяется право Польши без ограничения защиты, которую вам даёт право страны вашего проживания. Связь: создайте обращение (issue) на <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
 </article>
 
-<article lang="ja" data-lang="jp" hidden>
+<article lang="ja" data-lang="jp">
 <h1>利用規約</h1>
 <p class="updated">最終更新日：2026年12月17日</p>
 <p>この規約は Claw 2（ブラウザ版ゲーム、ダウンロード版、オンライン機能〈マルチプレイ、ロビー、ランキング〉、Discord の Claw 2 アクティビティ）に適用されます。プレイすることで、この規約に同意したものとみなされます。同意できない場合はゲームを利用しないでください。</p>
