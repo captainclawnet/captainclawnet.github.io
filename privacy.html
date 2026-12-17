@@ -16,7 +16,7 @@
 <div class="lang" role="group" aria-label="Language"></div>
 <header class="top"><a class="home" href="./"><svg class="icon" aria-hidden="true"><use href="icons.svg#back"/></svg><img src="logo2.webp" width="1600" height="797" alt="Claw 2"></a></header>
 <main class="doc">
-<article lang="en">
+<article lang="en" data-lang="en">
 <h1>Privacy Policy</h1>
 <p class="updated">Last updated: 17 December 2026</p>
 <p>Claw 2 is a free, non-commercial fan project. It has no ads, no payments and no user accounts of its own, and we never sell or share your data for marketing. This page explains what little data the game uses and why. It covers the browser version, the downloadable versions (Windows, macOS, Linux, Android, iOS) and the Claw 2 Discord Activity.</p>
@@ -70,7 +70,7 @@
 <p class="other">See also the <a href="terms.html">Terms of Service</a>.</p>
 </article>
 
-<article lang="pl" hidden>
+<article lang="pl" data-lang="pl" hidden>
 <h1>Polityka prywatności</h1>
 <p class="updated">Ostatnia aktualizacja: 17 grudnia 2026</p>
 <p>Claw 2 to darmowy, niekomercyjny projekt fanowski. Nie ma reklam, płatności ani własnych kont użytkowników i nigdy nie sprzedajemy ani nie udostępniamy Twoich danych w celach marketingowych. Ta strona wyjaśnia, z jakich nielicznych danych korzysta gra i po co. Dotyczy wersji przeglądarkowej, wersji do pobrania (Windows, macOS, Linux, Android, iOS) oraz Aktywności Claw 2 na Discordzie.</p>
@@ -123,8 +123,218 @@
 <p>Jeśli ta polityka się zmieni, zaktualizujemy tę stronę i jej datę.</p>
 <p class="other">Zobacz też <a href="terms.html">Regulamin</a>.</p>
 </article>
+
+<article lang="de" data-lang="de" hidden>
+<h1>Datenschutzerklärung</h1>
+<p class="updated">Zuletzt aktualisiert: 17. Dezember 2026</p>
+<p>Claw 2 ist ein kostenloses, nicht kommerzielles Fanprojekt. Es gibt keine Werbung, keine Zahlungen und keine eigenen Benutzerkonten, und wir verkaufen oder teilen deine Daten niemals zu Werbezwecken. Diese Seite erklärt, welche wenigen Daten das Spiel nutzt und wozu. Sie gilt für die Browserversion, die herunterladbaren Versionen (Windows, macOS, Linux, Android, iOS) und die Claw-2-Aktivität auf Discord.</p>
+<h2>1. Verantwortlicher</h2>
+<p>Verantwortlich für die Daten ist der Autor des Projekts Claw 2 (GitHub: captainclawnet). Kontakt: ein Issue auf <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a> eröffnen.</p>
+<h2>2. Spielstatistiken (abschaltbar)</h2>
+<p>Um zu sehen, welche Level zu schwer sind, Fehler zu finden und die Bestenlisten zu erstellen, sendet das Spiel Spielereignisse an <strong>PostHog</strong> mit Servern in der EU. Dazu gehören: gewählte Menüpunkte, Start, Abschluss oder Abbruch eines Levels, Spielzeit, Tode, Positionen auf der Levelkarte, gesammelte Schätze, besiegte Gegner, genutzte Cheats, Fehlerberichte sowie Spiel- und Asset-Version.</p>
+<ul>
+<li>Die Ereignisse sind mit einer zufälligen Kennung verknüpft, die auf deinem Gerät erzeugt wird, nicht mit deinem Namen. PostHog ist so eingestellt, dass deine IP-Adresse und dein Standort nicht gespeichert werden. Wir zeichnen weder deinen Bildschirm noch Klicks auf der Seite noch die Herkunftsseite auf.</li>
+<li>Wenn du Discord verbindest (Abschnitt 3), werden Ereignisse aus der Browser- und der Discord-Version mit deiner Discord-Benutzer-ID und deinem Benutzernamen verknüpft. So kommen deine Ergebnisse in die Bestenlisten.</li>
+<li>Du kannst das jederzeit mit dem Schalter <strong>Analytics</strong> im Menü <strong>Online</strong> des Spiels abschalten. In der Browserversion ist es automatisch aus, wenn dein Browser ein „Do Not Track“- oder „Global Privacy Control“-Signal sendet.</li>
+</ul>
+<h2>3. Discord (optional)</h2>
+<p>Du kannst ohne Discord spielen. Wenn du dich mit Discord anmeldest oder die Discord-Aktivität spielst, gibt Discord uns deine <strong>Benutzer-ID, deinen Benutzernamen, Anzeigenamen und Avatar</strong> weiter (Berechtigung „identify“). Je nach Funktion bittet das Spiel Discord außerdem darum:</p>
+<ul>
+<li>deine Freundesliste im Spiel anzuzeigen und dich Freunde einladen und Lobbys beitreten zu lassen (Discord Social SDK). Die Freundesliste wird nur gelesen, wenn du sie öffnest, und wird von uns nicht gespeichert;</li>
+<li>in deinem Discord-Status anzuzeigen, was du spielst;</li>
+<li>Lobbys und den Lobby-Chat zu betreiben. Chatnachrichten werden von Discord gemäß der <a href="https://discord.com/privacy" rel="noopener">Datenschutzerklärung von Discord</a> übertragen und gespeichert.</li>
+</ul>
+<p>Im Browser wird die Anmeldung in einem sicheren Sitzungscookie (<code>claw_session</code>) gehalten, das nach einer Stunde abläuft; das Discord-Zugriffstoken bleibt nur für diese Sitzung auf unserem Server. Die herunterladbaren Versionen speichern die Discord-Anmeldung auf deinem Gerät, damit du dich nicht jedes Mal anmelden musst. Den Zugriff von Claw 2 kannst du jederzeit in Discord unter <strong>Benutzereinstellungen → Autorisierte Apps</strong> entfernen.</p>
+<h2>4. Bestenlisten</h2>
+<p>Die Bestenlisten zeigen die besten Zeiten und Punktzahlen von Spielern, die Discord verbunden haben, unter ihrem <strong>Discord-Anzeigenamen</strong> (nie der ID), zusammen mit Level, Zeit, Punktzahl und übrigen Gegenständen. Ergebnisse mit Cheats, aus eigenen Leveln und Tests werden nicht berücksichtigt. Jeder, der das Spiel spielt, kann die Bestenlisten sehen.</p>
+<h2>5. Online-Mehrspieler</h2>
+<p>Der Online-Koop läuft über unseren Relay-Server bei <strong>Cloudflare</strong>. Während eines Spiels leitet er den Spielzustand (Spielerpositionen, Aktionen, Levelobjekte) und deine Discord-Identität zwischen den Spielern im Raum weiter. Das Relay hält diese Daten nur im Arbeitsspeicher, solange der Raum offen ist, und speichert sie nicht.</p>
+<h2>6. Downloads und Updates</h2>
+<p>Diese Website und die Spieldateien werden bei <strong>GitHub</strong> gehostet. Wenn du die Seite öffnest, das Spiel oder seine Asset-Pakete herunterlädst oder das Spiel nach Updates sucht, verbindet sich dein Gerät mit GitHub, das deine IP-Adresse gemäß der <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a> verarbeitet. Wir erhalten diese Protokolle nicht.</p>
+<h2>7. Auf deinem Gerät gespeicherte Daten</h2>
+<p>Einstellungen, Spielstände, die gewählte Sprache und deine Statistik-Wahl werden auf deinem Gerät gespeichert (im Browserspeicher oder im Spielordner). Sie bleiben bei dir und werden, abgesehen von dem oben Beschriebenen, nicht an uns gesendet.</p>
+<h2>8. Rechtsgrundlage und Speicherdauer</h2>
+<p>Spielstatistiken verarbeiten wir auf Grundlage unseres berechtigten Interesses, das Spiel zu verbessern und die Bestenlisten zu betreiben (Art. 6 Abs. 1 lit. f DSGVO), mit einfacher Abschaltmöglichkeit. Daten zu Discord, Bestenlisten und Mehrspieler verarbeiten wir, weil du diese Funktionen nutzen möchtest (Art. 6 Abs. 1 lit. b DSGVO). Statistiken bewahren wir auf, solange das Projekt läuft oder bis du ihre Löschung verlangst.</p>
+<h2>9. Dienstleister</h2>
+<p>PostHog (Statistiken, EU), Cloudflare (API und Mehrspieler-Relay), Discord (Anmeldung, Lobbys, Chat, Aktivität) und GitHub (Website und Downloads). Einige von ihnen können Daten außerhalb der EU mit den von der DSGVO geforderten Garantien verarbeiten.</p>
+<h2>10. Deine Rechte</h2>
+<p>Du kannst Auskunft über deine Daten, eine Kopie, Berichtigung oder Löschung verlangen, der Verarbeitung widersprechen oder sie einschränken lassen. Um deine Statistiken und Bestenlisten-Ergebnisse entfernen zu lassen, kontaktiere uns und nenne deinen Discord-Benutzernamen. Du kannst dich außerdem bei deiner Datenschutzaufsichtsbehörde beschweren.</p>
+<h2>11. Kinder</h2>
+<p>Die Discord-Funktionen sind nur für Personen, die Discord in ihrem Land nutzen dürfen (mindestens 13 Jahre). Das Spiel selbst kann ohne Angabe personenbezogener Daten gespielt werden.</p>
+<h2>12. Änderungen</h2>
+<p>Wenn sich diese Erklärung ändert, aktualisieren wir diese Seite und ihr Datum.</p>
+<p class="other">Siehe auch die <a href="terms.html">Nutzungsbedingungen</a>.</p>
+</article>
+
+<article lang="es" data-lang="es" hidden>
+<h1>Política de privacidad</h1>
+<p class="updated">Última actualización: 17 de diciembre de 2026</p>
+<p>Claw 2 es un proyecto gratuito y no comercial hecho por fans. No tiene anuncios, pagos ni cuentas de usuario propias, y nunca vendemos ni compartimos tus datos con fines de marketing. Esta página explica qué pocos datos usa el juego y para qué. Se aplica a la versión de navegador, a las versiones descargables (Windows, macOS, Linux, Android, iOS) y a la Actividad de Claw 2 en Discord.</p>
+<h2>1. Responsable</h2>
+<p>El responsable de los datos es el autor del proyecto Claw 2 (GitHub: captainclawnet). Contacto: abre una incidencia en <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
+<h2>2. Estadísticas de juego (se pueden desactivar)</h2>
+<p>Para saber qué niveles son demasiado difíciles, encontrar errores y crear las clasificaciones, el juego envía eventos de juego a <strong>PostHog</strong>, alojado en la UE. Incluyen: opciones de menú elegidas, nivel iniciado, terminado o abandonado, tiempo de juego, muertes, posiciones en el mapa del nivel, tesoros recogidos, enemigos derrotados, trucos usados, informes de errores y la versión del juego y de los recursos.</p>
+<ul>
+<li>Los eventos se vinculan a un identificador aleatorio creado en tu dispositivo, no a tu nombre. Configuramos PostHog para que no guarde tu dirección IP ni tu ubicación, y no grabamos tu pantalla, los clics en la página ni la página de la que vienes.</li>
+<li>Si conectas Discord (sección 3), los eventos de las versiones de navegador y de Discord se vinculan a tu ID de usuario y nombre de usuario de Discord. Así aparecen tus resultados en las clasificaciones.</li>
+<li>Puedes desactivarlo en cualquier momento con el interruptor <strong>Analytics</strong> del menú <strong>Online</strong> del juego. En la versión de navegador se desactiva automáticamente si tu navegador envía la señal “Do Not Track” o “Global Privacy Control”.</li>
+</ul>
+<h2>3. Discord (opcional)</h2>
+<p>Puedes jugar sin Discord. Si inicias sesión con Discord o juegas la Actividad de Discord, Discord nos comparte tu <strong>ID de usuario, nombre de usuario, nombre visible y avatar</strong> (permiso “identify”). Según la función, el juego también pide a Discord:</p>
+<ul>
+<li>mostrar tu lista de amigos dentro del juego y permitirte invitar a amigos y unirte a salas (Discord Social SDK). La lista de amigos solo se lee cuando la abres y no la guardamos;</li>
+<li>mostrar en tu estado de Discord a qué estás jugando;</li>
+<li>gestionar las salas y su chat. Los mensajes del chat los envía y guarda Discord según la <a href="https://discord.com/privacy" rel="noopener">Política de privacidad de Discord</a>.</li>
+</ul>
+<p>En el navegador, la sesión se guarda en una cookie de sesión segura (<code>claw_session</code>) que caduca a la hora; el token de acceso de Discord permanece en nuestro servidor solo durante esa sesión. Las versiones descargables guardan el inicio de sesión de Discord en tu dispositivo para que no tengas que entrar cada vez. Puedes retirar el acceso de Claw 2 cuando quieras en Discord, en <strong>Ajustes de usuario → Aplicaciones autorizadas</strong>.</p>
+<h2>4. Clasificaciones</h2>
+<p>Las clasificaciones muestran los mejores tiempos y puntuaciones de los jugadores que conectaron Discord, con su <strong>nombre visible de Discord</strong> (nunca el ID), junto con el nivel, el tiempo, la puntuación y los objetos restantes. Se excluyen los resultados con trucos, de niveles personalizados y de pruebas. Cualquiera que juegue puede ver las clasificaciones.</p>
+<h2>5. Multijugador en línea</h2>
+<p>El cooperativo en línea funciona a través de nuestro servidor de retransmisión en <strong>Cloudflare</strong>. Durante la partida transmite entre los jugadores de la sala el estado del juego (posiciones, acciones, objetos del nivel) y tu identidad de Discord. Solo lo mantiene en memoria mientras la sala está abierta y no lo guarda.</p>
+<h2>6. Descargas y actualizaciones</h2>
+<p>Este sitio web y los archivos del juego están alojados en <strong>GitHub</strong>. Cuando abres el sitio, descargas el juego o sus paquetes de recursos, o el juego busca actualizaciones, tu dispositivo se conecta a GitHub, que trata tu dirección IP según su <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Declaración de privacidad</a>. Nosotros no recibimos esos registros.</p>
+<h2>7. Datos guardados en tu dispositivo</h2>
+<p>Tus ajustes, partidas guardadas, idioma elegido y tu decisión sobre las estadísticas se guardan en tu dispositivo (en el almacenamiento del navegador o en la carpeta del juego). Se quedan contigo y no se nos envían, salvo lo descrito arriba.</p>
+<h2>8. Base legal y conservación</h2>
+<p>Tratamos las estadísticas de juego por nuestro interés legítimo en mejorar el juego y mantener las clasificaciones (art. 6.1.f del RGPD), con una forma sencilla de desactivarlas. Los datos de Discord, clasificaciones y multijugador se tratan porque decides usar esas funciones (art. 6.1.b del RGPD). Las estadísticas se conservan mientras el proyecto siga activo o hasta que pidas su eliminación.</p>
+<h2>9. Proveedores de servicios</h2>
+<p>PostHog (estadísticas, UE), Cloudflare (API y servidor multijugador), Discord (inicio de sesión, salas, chat, Actividad) y GitHub (sitio web y descargas). Algunos pueden tratar datos fuera de la UE con las garantías que exige el RGPD.</p>
+<h2>10. Tus derechos</h2>
+<p>Puedes solicitar el acceso a tus datos, una copia, su rectificación o eliminación, oponerte a su tratamiento o limitarlo. Para eliminar tus estadísticas y resultados de las clasificaciones, contáctanos indicando tu nombre de usuario de Discord. También puedes presentar una reclamación ante tu autoridad de protección de datos.</p>
+<h2>11. Menores</h2>
+<p>Las funciones de Discord son solo para quienes pueden usar Discord en su país (al menos 13 años). El juego en sí se puede jugar sin dar ningún dato personal.</p>
+<h2>12. Cambios</h2>
+<p>Si esta política cambia, actualizaremos esta página y su fecha.</p>
+<p class="other">Consulta también los <a href="terms.html">Términos del servicio</a>.</p>
+</article>
+
+<article lang="pt-BR" data-lang="br" hidden>
+<h1>Política de privacidade</h1>
+<p class="updated">Última atualização: 17 de dezembro de 2026</p>
+<p>Claw 2 é um projeto gratuito e não comercial feito por fãs. Não tem anúncios, pagamentos nem contas de usuário próprias, e nunca vendemos nem compartilhamos seus dados para marketing. Esta página explica quais poucos dados o jogo usa e por quê. Ela vale para a versão de navegador, as versões para download (Windows, macOS, Linux, Android, iOS) e a Atividade do Claw 2 no Discord.</p>
+<h2>1. Controlador</h2>
+<p>O controlador dos dados é o autor do projeto Claw 2 (GitHub: captainclawnet). Contato: abra uma issue em <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
+<h2>2. Estatísticas de jogo (podem ser desativadas)</h2>
+<p>Para ver quais fases estão difíceis demais, encontrar bugs e montar as classificações, o jogo envia eventos de jogo ao <strong>PostHog</strong>, hospedado na UE. Eles incluem: opções de menu escolhidas, fase iniciada, concluída ou abandonada, tempo de jogo, mortes, posições no mapa da fase, tesouros coletados, inimigos derrotados, trapaças usadas, relatórios de erro e a versão do jogo e dos recursos.</p>
+<ul>
+<li>Os eventos são ligados a um identificador aleatório criado no seu dispositivo, não ao seu nome. Configuramos o PostHog para não guardar seu endereço IP nem sua localização, e não gravamos sua tela, cliques na página nem a página de onde você veio.</li>
+<li>Se você conectar o Discord (seção 3), os eventos das versões de navegador e do Discord são ligados ao seu ID e nome de usuário do Discord. É assim que seus resultados entram nas classificações.</li>
+<li>Você pode desativar isso a qualquer momento no botão <strong>Analytics</strong> do menu <strong>Online</strong> do jogo. Na versão de navegador, fica desativado automaticamente quando seu navegador envia o sinal “Do Not Track” ou “Global Privacy Control”.</li>
+</ul>
+<h2>3. Discord (opcional)</h2>
+<p>Você pode jogar sem Discord. Se entrar com o Discord ou jogar a Atividade do Discord, o Discord compartilha conosco seu <strong>ID de usuário, nome de usuário, nome de exibição e avatar</strong> (permissão “identify”). Dependendo do recurso, o jogo também pede ao Discord para:</p>
+<ul>
+<li>mostrar sua lista de amigos dentro do jogo e permitir convidar amigos e entrar em salas (Discord Social SDK). A lista de amigos só é lida quando você a abre e não é guardada por nós;</li>
+<li>mostrar no seu status do Discord o que você está jogando;</li>
+<li>gerenciar as salas e o chat das salas. As mensagens do chat são enviadas e guardadas pelo Discord conforme a <a href="https://discord.com/privacy" rel="noopener">Política de privacidade do Discord</a>.</li>
+</ul>
+<p>No navegador, o login fica em um cookie de sessão seguro (<code>claw_session</code>) que expira em uma hora; o token de acesso do Discord fica no nosso servidor só durante essa sessão. As versões para download guardam o login do Discord no seu dispositivo para você não precisar entrar toda vez. Você pode remover o acesso do Claw 2 a qualquer momento no Discord, em <strong>Configurações de usuário → Aplicativos autorizados</strong>.</p>
+<h2>4. Classificações</h2>
+<p>As classificações mostram os melhores tempos e pontuações dos jogadores que conectaram o Discord, com o <strong>nome de exibição do Discord</strong> (nunca o ID), junto com a fase, o tempo, a pontuação e os itens restantes. Resultados com trapaças, de fases personalizadas e de testes ficam de fora. Qualquer pessoa que jogue pode ver as classificações.</p>
+<h2>5. Multijogador online</h2>
+<p>O cooperativo online funciona por meio do nosso servidor de retransmissão na <strong>Cloudflare</strong>. Durante a partida, ele repassa entre os jogadores da sala o estado do jogo (posições, ações, objetos da fase) e sua identidade do Discord. Ele mantém esses dados só na memória enquanto a sala está aberta e não os salva.</p>
+<h2>6. Downloads e atualizações</h2>
+<p>Este site e os arquivos do jogo estão hospedados no <strong>GitHub</strong>. Quando você abre o site, baixa o jogo ou seus pacotes de recursos, ou quando o jogo procura atualizações, seu dispositivo se conecta ao GitHub, que trata seu endereço IP conforme a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Declaração de privacidade do GitHub</a>. Nós não recebemos esses registros.</p>
+<h2>7. Dados guardados no seu dispositivo</h2>
+<p>Suas configurações, jogos salvos, idioma escolhido e sua escolha sobre estatísticas ficam no seu dispositivo (no armazenamento do navegador ou na pasta do jogo). Eles ficam com você e não são enviados para nós, exceto o que foi descrito acima.</p>
+<h2>8. Base legal e retenção</h2>
+<p>Tratamos as estatísticas de jogo com base no nosso legítimo interesse em melhorar o jogo e manter as classificações (art. 6(1)(f) do RGPD/GDPR; art. 7, IX da LGPD), com uma forma simples de desativar. Os dados do Discord, das classificações e do multijogador são tratados porque você escolhe usar esses recursos. As estatísticas são guardadas enquanto o projeto existir ou até você pedir que sejam apagadas.</p>
+<h2>9. Prestadores de serviço</h2>
+<p>PostHog (estatísticas, UE), Cloudflare (API e servidor multijogador), Discord (login, salas, chat, Atividade) e GitHub (site e downloads). Alguns deles podem tratar dados fora da UE com as garantias exigidas por lei.</p>
+<h2>10. Seus direitos</h2>
+<p>Você pode pedir acesso aos seus dados, uma cópia, correção ou exclusão, se opor ao tratamento ou limitá-lo. Para remover suas estatísticas e resultados das classificações, fale conosco e informe seu nome de usuário do Discord. Você também pode reclamar à autoridade de proteção de dados do seu país (no Brasil, a ANPD).</p>
+<h2>11. Crianças</h2>
+<p>Os recursos do Discord são só para quem pode usar o Discord no seu país (pelo menos 13 anos). O jogo em si pode ser jogado sem fornecer nenhum dado pessoal.</p>
+<h2>12. Alterações</h2>
+<p>Se esta política mudar, atualizaremos esta página e a data.</p>
+<p class="other">Veja também os <a href="terms.html">Termos de serviço</a>.</p>
+</article>
+
+<article lang="ru" data-lang="ru" hidden>
+<h1>Политика конфиденциальности</h1>
+<p class="updated">Последнее обновление: 17 декабря 2026 г.</p>
+<p>Claw 2 — бесплатный некоммерческий фанатский проект. В нём нет рекламы, платежей и собственных учётных записей, и мы никогда не продаём и не передаём ваши данные в маркетинговых целях. Эта страница объясняет, какие немногие данные использует игра и зачем. Она относится к браузерной версии, загружаемым версиям (Windows, macOS, Linux, Android, iOS) и Активности Claw 2 в Discord.</p>
+<h2>1. Кто отвечает за данные</h2>
+<p>Оператором данных является автор проекта Claw 2 (GitHub: captainclawnet). Связь: создайте обращение (issue) на <a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a>.</p>
+<h2>2. Игровая статистика (можно отключить)</h2>
+<p>Чтобы понять, какие уровни слишком сложные, находить ошибки и составлять таблицы рекордов, игра отправляет игровые события в сервис <strong>PostHog</strong>, размещённый в ЕС. Это, например: выбранные пункты меню, начало, прохождение или выход из уровня, время игры, гибели, позиции на карте уровня, собранные сокровища, побеждённые враги, использованные читы, отчёты об ошибках, версия игры и ресурсов.</p>
+<ul>
+<li>События привязаны к случайному идентификатору, созданному на вашем устройстве, а не к вашему имени. PostHog настроен так, чтобы не сохранять ваш IP-адрес и местоположение. Мы не записываем ваш экран, клики на странице и адрес, с которого вы пришли.</li>
+<li>Если вы подключите Discord (раздел 3), события из браузерной версии и Discord привязываются к вашему ID и имени пользователя Discord. Именно так ваши результаты попадают в таблицы рекордов.</li>
+<li>Это можно отключить в любой момент переключателем <strong>Analytics</strong> в меню <strong>Online</strong> в игре. В браузерной версии статистика отключается автоматически, если браузер отправляет сигнал «Do Not Track» или «Global Privacy Control».</li>
+</ul>
+<h2>3. Discord (по желанию)</h2>
+<p>Играть можно без Discord. Если вы входите через Discord или играете в Активность Discord, Discord передаёт нам ваши <strong>ID пользователя, имя пользователя, отображаемое имя и аватар</strong> (разрешение «identify»). В зависимости от функции игра также просит Discord:</p>
+<ul>
+<li>показывать ваш список друзей в игре, приглашать друзей и присоединяться к лобби (Discord Social SDK). Список друзей читается только когда вы его открываете, и мы его не сохраняем;</li>
+<li>показывать в вашем статусе Discord, во что вы играете;</li>
+<li>обслуживать лобби и чат лобби. Сообщения чата передаёт и хранит Discord согласно <a href="https://discord.com/privacy" rel="noopener">Политике конфиденциальности Discord</a>.</li>
+</ul>
+<p>В браузере вход хранится в защищённом сеансовом cookie (<code>claw_session</code>), который истекает через час; токен доступа Discord хранится на нашем сервере только на время этого сеанса. Загружаемые версии запоминают вход в Discord на вашем устройстве, чтобы не входить каждый раз. Вы можете в любой момент отозвать доступ Claw 2 в Discord: <strong>Настройки пользователя → Авторизованные приложения</strong>.</p>
+<h2>4. Таблицы рекордов</h2>
+<p>Таблицы рекордов показывают лучшее время и очки игроков, подключивших Discord, под их <strong>отображаемым именем Discord</strong> (никогда не ID), вместе с уровнем, временем, очками и оставшимися предметами. Результаты с читами, из пользовательских уровней и тестовые не учитываются. Таблицы видит любой, кто играет в игру.</p>
+<h2>5. Сетевая игра</h2>
+<p>Сетевой кооператив работает через наш сервер-ретранслятор в <strong>Cloudflare</strong>. Во время игры он передаёт между игроками в комнате состояние игры (позиции игроков, действия, объекты уровня) и вашу личность в Discord. Ретранслятор хранит эти данные только в памяти, пока комната открыта, и не сохраняет их.</p>
+<h2>6. Загрузки и обновления</h2>
+<p>Этот сайт и файлы игры размещены на <strong>GitHub</strong>. Когда вы открываете сайт, скачиваете игру или её пакеты ресурсов, или когда игра проверяет обновления, ваше устройство подключается к GitHub, который обрабатывает ваш IP-адрес согласно своему <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Заявлению о конфиденциальности</a>. Мы не получаем эти журналы.</p>
+<h2>7. Данные на вашем устройстве</h2>
+<p>Настройки, сохранения, выбранный язык и ваш выбор насчёт статистики хранятся на вашем устройстве (в хранилище браузера или в папке игры). Они остаются у вас и не отправляются нам, кроме описанного выше.</p>
+<h2>8. Правовое основание и срок хранения</h2>
+<p>Игровую статистику мы обрабатываем на основании законного интереса — улучшать игру и вести таблицы рекордов (ст. 6(1)(f) GDPR), с простой возможностью отключения. Данные Discord, таблиц рекордов и сетевой игры обрабатываются потому, что вы сами решаете пользоваться этими функциями (ст. 6(1)(b) GDPR). Статистика хранится, пока существует проект, или до тех пор, пока вы не попросите её удалить.</p>
+<h2>9. Поставщики услуг</h2>
+<p>PostHog (статистика, ЕС), Cloudflare (API и сервер сетевой игры), Discord (вход, лобби, чат, Активность) и GitHub (сайт и загрузки). Некоторые из них могут обрабатывать данные за пределами ЕС с гарантиями, которых требует GDPR.</p>
+<h2>10. Ваши права</h2>
+<p>Вы можете запросить доступ к своим данным, их копию, исправление или удаление, возразить против обработки или ограничить её. Чтобы удалить свою статистику и результаты из таблиц рекордов, свяжитесь с нами и укажите имя пользователя Discord. Вы также можете подать жалобу в орган по защите данных своей страны.</p>
+<h2>11. Дети</h2>
+<p>Функции Discord предназначены только для тех, кому разрешено пользоваться Discord в их стране (не младше 13 лет). В саму игру можно играть, не сообщая никаких персональных данных.</p>
+<h2>12. Изменения</h2>
+<p>Если эта политика изменится, мы обновим эту страницу и её дату.</p>
+<p class="other">См. также <a href="terms.html">Условия использования</a>.</p>
+</article>
+
+<article lang="ja" data-lang="jp" hidden>
+<h1>プライバシーポリシー</h1>
+<p class="updated">最終更新日：2026年12月17日</p>
+<p>Claw 2 は無料・非営利のファンプロジェクトです。広告、課金、独自のユーザーアカウントはなく、あなたのデータをマーケティング目的で販売・共有することは一切ありません。このページでは、ゲームが使うわずかなデータとその目的を説明します。対象はブラウザ版、ダウンロード版（Windows、macOS、Linux、Android、iOS）、および Discord の Claw 2 アクティビティです。</p>
+<h2>1. 管理者</h2>
+<p>データの管理者は Claw 2 プロジェクトの作者（GitHub: captainclawnet）です。連絡先：<a href="https://github.com/captainclawnet/Claw2/issues" rel="noopener">github.com/captainclawnet/Claw2/issues</a> で issue を作成してください。</p>
+<h2>2. プレイ統計（オフにできます）</h2>
+<p>難しすぎるレベルを見つけ、バグを探し、ランキングを作るために、ゲームはEU内でホストされている <strong>PostHog</strong> にプレイイベントを送信します。内容は、選んだメニュー項目、レベルの開始・クリア・中断、プレイ時間、死亡回数、レベルマップ上の位置、拾ったお宝、倒した敵、使ったチート、エラーレポート、ゲームとアセットのバージョンなどです。</p>
+<ul>
+<li>イベントはあなたの名前ではなく、端末上で作られたランダムなIDに結び付けられます。PostHog はIPアドレスや位置情報を保存しないよう設定しています。画面の録画、ページ上のクリックの記録、参照元ページの記録は行いません。</li>
+<li>Discord を連携すると（第3項）、ブラウザ版と Discord 版のイベントはあなたの Discord ユーザーIDとユーザー名に結び付けられます。これによりあなたの記録がランキングに載ります。</li>
+<li>ゲームの <strong>Online</strong> メニューにある <strong>Analytics</strong> スイッチでいつでもオフにできます。ブラウザ版では、ブラウザが「Do Not Track」または「Global Privacy Control」を送信している場合、自動的にオフになります。</li>
+</ul>
+<h2>3. Discord（任意）</h2>
+<p>Discord なしでも遊べます。Discord でログインするか Discord アクティビティで遊ぶと、Discord から <strong>ユーザーID、ユーザー名、表示名、アバター</strong> が共有されます（「identify」権限）。機能によっては、ゲームは Discord に次のことも依頼します：</p>
+<ul>
+<li>ゲーム内にフレンドリストを表示し、フレンドの招待やロビーへの参加を可能にする（Discord Social SDK）。フレンドリストは開いたときだけ読み込まれ、私たちは保存しません。</li>
+<li>Discord のステータスにプレイ中のゲームを表示する。</li>
+<li>ロビーとロビーチャットを運営する。チャットメッセージは <a href="https://discord.com/privacy" rel="noopener">Discord のプライバシーポリシー</a> に従って Discord が送信・保存します。</li>
+</ul>
+<p>ブラウザでは、ログイン状態は1時間で期限切れになる安全なセッションCookie（<code>claw_session</code>）に保持され、Discord のアクセストークンはそのセッションの間だけ私たちのサーバーに置かれます。ダウンロード版は毎回ログインしなくて済むよう、Discord のログイン情報を端末に保存します。Claw 2 へのアクセス許可は、Discord の <strong>ユーザー設定 → 認可済みアプリ</strong> でいつでも取り消せます。</p>
+<h2>4. ランキング</h2>
+<p>ランキングには、Discord を連携したプレイヤーのベストタイムとスコアが、<strong>Discord の表示名</strong>（IDは表示しません）とともに、レベル、タイム、スコア、残りアイテムと一緒に表示されます。チート使用、カスタムレベル、テストの記録は除外されます。ランキングはゲームをプレイする誰でも見られます。</p>
+<h2>5. オンラインマルチプレイ</h2>
+<p>オンライン協力プレイは <strong>Cloudflare</strong> 上の中継サーバーを通じて行われます。プレイ中、ゲームの状態（プレイヤーの位置、行動、レベル内のオブジェクト）とあなたの Discord の識別情報を、ルーム内のプレイヤー間で中継します。中継サーバーはルームが開いている間だけメモリ上に保持し、保存はしません。</p>
+<h2>6. ダウンロードとアップデート</h2>
+<p>このサイトとゲームファイルは <strong>GitHub</strong> でホストされています。サイトを開いたとき、ゲームやアセットパックをダウンロードしたとき、またはゲームがアップデートを確認するとき、端末は GitHub に接続し、GitHub は <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub のプライバシーステートメント</a> に従ってIPアドレスを処理します。私たちはそのログを受け取りません。</p>
+<h2>7. 端末に保存されるデータ</h2>
+<p>設定、セーブデータ、選んだ言語、統計についての選択は、端末（ブラウザのストレージまたはゲームフォルダ）に保存されます。上記を除き、これらが私たちに送られることはありません。</p>
+<h2>8. 法的根拠と保存期間</h2>
+<p>プレイ統計は、ゲームの改善とランキング運営という正当な利益（GDPR 第6条1項(f)）に基づいて処理し、簡単にオフにできるようにしています。Discord、ランキング、マルチプレイのデータは、あなたがそれらの機能を使うことを選んだために処理します（GDPR 第6条1項(b)）。統計はプロジェクトが続く間、またはあなたが削除を求めるまで保存します。</p>
+<h2>9. サービス提供者</h2>
+<p>PostHog（統計、EU）、Cloudflare（API とマルチプレイ中継）、Discord（ログイン、ロビー、チャット、アクティビティ）、GitHub（サイトとダウンロード）。一部はGDPRが求める保護措置のもとでEU外でデータを処理することがあります。</p>
+<h2>10. あなたの権利</h2>
+<p>あなたは、自分のデータへのアクセス、コピー、訂正、削除を求めたり、処理に異議を唱えたり、処理の制限を求めたりできます。統計とランキングの記録を削除したい場合は、Discord のユーザー名を添えてご連絡ください。また、お住まいの国のデータ保護機関に苦情を申し立てることもできます。</p>
+<h2>11. 子ども</h2>
+<p>Discord の機能は、お住まいの国で Discord を利用できる方（13歳以上）のみが対象です。ゲーム自体は個人データを一切提供せずに遊べます。</p>
+<h2>12. 変更</h2>
+<p>このポリシーを変更した場合は、このページと日付を更新します。</p>
+<p class="other"><a href="terms.html">利用規約</a>もあわせてご覧ください。</p>
+</article>
 </main>
-<footer><span class="legal"><a href="terms.html">Terms of Service / Regulamin</a> · <a href="privacy.html">Privacy Policy / Polityka prywatności</a></span><br>Claw 2 is an unofficial fan project. Captain Claw was created by Monolith Productions in 1997.</footer>
+<footer><span data-i18n="disclaimer">Claw 2 is an unofficial fan project. Captain Claw was created by Monolith Productions in 1997.</span><br><a href="https://www.flaticon.com/authors/freepik" rel="noopener" data-i18n="flags">Flag icons by Freepik from flaticon.com</a><br><span class="legal"><a href="terms.html" data-i18n="terms">Terms of Service</a> · <a href="privacy.html" data-i18n="privacy">Privacy Policy</a></span></footer>
 <script src="site.js"></script>
 <script src="legal.js"></script>
 </body>

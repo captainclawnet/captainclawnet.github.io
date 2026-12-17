@@ -59,13 +59,27 @@ function tidy(value) {
 }
 // Labels shared by every page (footer links), used when a page does not set its own.
 site.common = {
-  en: {terms: 'Terms of Service', privacy: 'Privacy Policy'},
-  pl: {terms: 'Regulamin', privacy: 'Polityka prywatności'},
-  de: {terms: 'Nutzungsbedingungen', privacy: 'Datenschutzerklärung'},
-  es: {terms: 'Términos del servicio', privacy: 'Política de privacidad'},
-  br: {terms: 'Termos de serviço', privacy: 'Política de privacidade'},
-  ru: {terms: 'Условия использования', privacy: 'Политика конфиденциальности'},
-  jp: {terms: '利用規約', privacy: 'プライバシーポリシー'}
+  en: {terms: 'Terms of Service', privacy: 'Privacy Policy',
+      disclaimer: 'Claw 2 is an unofficial fan project. Captain Claw was created by Monolith Productions in 1997.',
+      flags: 'Flag icons by Freepik from flaticon.com'},
+  pl: {terms: 'Regulamin', privacy: 'Polityka prywatności',
+      disclaimer: 'Claw 2 to nieoficjalny projekt fanowski. Captain Claw został stworzony przez Monolith Productions w 1997 roku.',
+      flags: 'Ikony flag: Freepik, flaticon.com'},
+  de: {terms: 'Nutzungsbedingungen', privacy: 'Datenschutzerklärung',
+      disclaimer: 'Claw 2 ist ein inoffizielles Fanprojekt. Captain Claw wurde 1997 von Monolith Productions entwickelt.',
+      flags: 'Flaggensymbole von Freepik, flaticon.com'},
+  es: {terms: 'Términos del servicio', privacy: 'Política de privacidad',
+      disclaimer: 'Claw 2 es un proyecto no oficial hecho por fans. Captain Claw fue creado por Monolith Productions en 1997.',
+      flags: 'Iconos de banderas de Freepik, flaticon.com'},
+  br: {terms: 'Termos de serviço', privacy: 'Política de privacidade',
+      disclaimer: 'Claw 2 é um projeto não oficial feito por fãs. Captain Claw foi criado pela Monolith Productions em 1997.',
+      flags: 'Ícones de bandeiras de Freepik, flaticon.com'},
+  ru: {terms: 'Условия использования', privacy: 'Политика конфиденциальности',
+      disclaimer: 'Claw 2 — неофициальный фанатский проект. Captain Claw создан Monolith Productions в 1997 году.',
+      flags: 'Иконки флагов: Freepik, flaticon.com'},
+  jp: {terms: '利用規約', privacy: 'プライバシーポリシー',
+      disclaimer: 'Claw 2 は非公式のファンプロジェクトです。Captain Claw は1997年にMonolith Productionsが制作しました。',
+      flags: '国旗アイコン: Freepik, flaticon.com'}
 };
 site.t = function (key) {
   var value = site.text[site.lang][key];
