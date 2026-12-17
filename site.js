@@ -57,9 +57,22 @@ function tidy(value) {
   }
   return value;
 }
+// Labels shared by every page (footer links), used when a page does not set its own.
+site.common = {
+  en: {terms: 'Terms of Service', privacy: 'Privacy Policy'},
+  pl: {terms: 'Regulamin', privacy: 'Polityka prywatności'},
+  de: {terms: 'Nutzungsbedingungen', privacy: 'Datenschutzerklärung'},
+  es: {terms: 'Términos del servicio', privacy: 'Política de privacidad'},
+  br: {terms: 'Termos de serviço', privacy: 'Política de privacidade'},
+  ru: {terms: 'Условия использования', privacy: 'Политика конфиденциальности'},
+  jp: {terms: '利用規約', privacy: 'プライバシーポリシー'}
+};
 site.t = function (key) {
   var value = site.text[site.lang][key];
-  return tidy(value === undefined ? site.text.en[key] : value);
+  if (value === undefined) value = site.common[site.lang][key];
+  if (value === undefined) value = site.text.en[key];
+  if (value === undefined) value = site.common.en[key];
+  return tidy(value);
 };
 site.applyText = function () {
   document.documentElement.lang = known(site.lang).tag;
