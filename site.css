@@ -3,7 +3,7 @@
 @font-face{font-family:"Claw Bookman";src:local("Bookman Old Style Bold"),local("BookmanOldStyle-Bold"),url(fonts/bookman-bold.woff) format("woff");font-weight:700;font-display:swap}
 :root{--ink:#f8eccf;--muted:#c5bed8;--gold:#e9be6c;--gold-hi:#f5c66c;--deep:#080720;--line:#48405c;--serif:"Claw Bookman","Bookman Old Style",Georgia,"Times New Roman",serif;--sans:var(--serif)}
 *{box-sizing:border-box}
-html{background:var(--deep);color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{scrollbar-gutter:stable;background:var(--deep);color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{position:relative;margin:0;min-height:100vh;min-height:100svh}
 /* Night sea from the game's online menu, behind a soft glow and a dark fade. */
 body::before{content:"";position:fixed;z-index:-1;inset:0;background:radial-gradient(ellipse 55% 60% at 30% 45%,#3b2c7a55,transparent 70%),linear-gradient(#08072000 50%,#08072099),url(sea.webp) 50% 100%/cover no-repeat,var(--deep)}
