@@ -118,7 +118,9 @@ site.onLanguage = function (render) {
   buildSwitcher();
   var buttons = document.querySelectorAll('.lang button');
   for (var i = 0; i < buttons.length; i++) buttons[i].addEventListener('click', function () {
+    var previous = site.lang;
     site.lang = this.getAttribute('data-lang');
+    if (site.track && site.lang !== previous) site.track('site_language_changed', {from_language: previous, to_language: site.lang});
     try { localStorage.setItem('claw-home-lang', site.lang); } catch (e) {}
     render();
   });

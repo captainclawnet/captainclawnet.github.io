@@ -17,3 +17,7 @@ html[data-lang="es"] article[data-lang="es"]{display:block}
 html[data-lang="br"] article[data-lang="br"]{display:block}
 html[data-lang="ru"] article[data-lang="ru"]{display:block}
 html[data-lang="jp"] article[data-lang="jp"]{display:block}
+.doc h3{margin:22px 0 6px;font:700 17px/1.35 var(--serif);color:var(--ink)}
+.analytics-switch{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.analytics-switch[hidden],.analytics-switch [hidden]{display:none}
+.analytics-switch .btn{min-height:40px;padding:0 18px;font-size:15px}
